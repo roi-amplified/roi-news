@@ -9,7 +9,7 @@ Daily marketing news for [ROI Amplified](https://roiamplified.com), written by t
 
 Each run researches the news from the outlets listed in [CLAUDE.md](CLAUDE.md), writes one edition to `editions/`, checks it with `tools/check_edition.py` and pushes it to `main`.
 
-The staging site, staging41.roiamplified.com, downloads this repository every hour and publishes new or changed editions at `/news/`. The importer lives in the theme module `roi-brand/news.php`. Because SiteGround's robot check keeps outside requests away from staging, Armistice also runs `wp roi-news pull` over SSH a few times each morning.
+The staging site, staging41.roiamplified.com, downloads this repository every hour and publishes new or changed editions at `/news/`. The importer lives in the theme module `roi-brand/news.php`. That hourly check only runs when someone visits staging, because SiteGround's robot check keeps outside requests away, so Armistice also runs `wp roi-news pull` over SSH at 7:15, 8:15, 9:15 and 12:15, and 6:15 pm Eastern.
 
 ## Editing and control
 
