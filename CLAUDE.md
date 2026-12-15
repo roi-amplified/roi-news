@@ -32,7 +32,15 @@ Choose stories from these outlets and first-party newsrooms. Cite the original a
 
 ## Choosing the story
 
-Rank the candidates from the reporting window by these three tests.
+Find candidates in this order and keep a short table of each one, the outlets that covered it and when it was first reported.
+
+- Techmeme's front page (https://www.techmeme.com), which ranks tech stories by how widely they are covered. Look for advertising, search, social, AI and marketing software items.
+- The newest articles at Search Engine Land, Search Engine Roundtable, MarTech, Marketing Dive, Adweek, Digiday, Social Media Today and PPC Land. When a page will not load, use WebSearch with the outlet's name and today's date.
+- The first-party newsrooms above.
+
+A story is in the window when its first report came in the last 36 hours, or since Saturday morning for Monday's edition. An older announcement that only now drew wide coverage can count. Say when it was first announced.
+
+Rank the candidates by these three tests. The story covered by the most outlets on the list wins, unless a less-covered story clearly matters more to small and mid-size businesses.
 
 1. Reach. How many of the outlets above covered it, and how much discussion it drew from marketers on X, LinkedIn and YouTube.
 2. Consequence. Whether it changes what a small or mid-size business should spend, test or fix in search, ads, social, email, its website or its CRM.
@@ -47,11 +55,15 @@ Skip a story the last seven editions already covered unless something material c
 - A quote must be the verbatim words of a named person, taken from a source you list, with that source's number. Never put a paraphrase in quotation marks.
 - Never guess or build a URL. Every link, X post and YouTube video must come from a page or search result you saw in this run.
 
-## X posts and YouTube videos
+## Quotes, X posts and YouTube videos
 
-- Add an X post to a section only when it is the original post from a person or company central to the story, such as the company itself, its liaison, the reporter who broke it or a well-known practitioner reacting with substance. Use its permalink, https://x.com/<handle>/status/<id>. Leave it out when you cannot confirm the permalink.
-- Add a YouTube video only when it comes from the company involved, a trade outlet or a recognized practitioner and explains this specific change. Use https://www.youtube.com/watch?v=<id>. Use one video per edition at most, and leave it out when nothing fits.
-- A daily usually carries one or two of these. Never pad a story with loosely related posts.
+Readers see these on the page as pull quotes, embedded posts and an embedded video, so look for all three on every story.
+
+- Every publishable edition carries at least one verbatim quote from a named person. Good sources are the named author of the company's announcement, a spokesperson, a product lead, or an expert quoted in the coverage.
+- Search for X posts with WebSearch, using queries such as site:x.com plus the company and the feature. Check these accounts first when they fit the topic: @searchliaison (Google Search Liaison), @adsliaison (Google Ads Liaison), @googlesearchc (Google Search Central), @rustybrick (Barry Schwartz), @lilyraynyc (Lily Ray), @glenngabe (Glenn Gabe), @aleyda (Aleyda Solis), @navahhopkins (Navah Hopkins) and @MattNavarra (Matt Navarra), plus the company's own account.
+- Add an X post when it is the original post from the company, its liaison, the reporter who broke the story or a well-known practitioner reacting with substance. Use the exact permalink from a search result or source page, https://x.com/<handle>/status/<id>. Never build a status URL yourself.
+- Search for a video with site:youtube.com plus the company and the feature. Add one when it comes from the company involved, a trade outlet or a recognized practitioner, explains this specific change and was published in the last 30 days. Use https://www.youtube.com/watch?v=<id>, one video per edition at most.
+- Most widely covered stories have an X post worth embedding. Leave a post or video out only when nothing relevant exists, and never pad a story with loosely related ones.
 
 ## Edition format
 

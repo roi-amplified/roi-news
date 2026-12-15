@@ -70,6 +70,8 @@ def check_sections(edition, editions_dir, problems):
         problems.append(f"sections hold {words} words, expected {low} to {high}")
     if links == 0:
         problems.append("no inline source links in the sections")
+    if not any((section.get("quote") or {}).get("text") for section in edition.get("sections") or []):
+        problems.append("needs at least one verbatim quote from a named person")
     if videos > 1:
         problems.append("use one YouTube video per edition at most")
     if tweets > 3:

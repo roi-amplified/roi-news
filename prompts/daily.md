@@ -4,9 +4,9 @@ Runs Monday to Saturday. CLAUDE.md sets the voice, sourcing, embed and file rule
 
 1. Get today's date in Eastern time with `TZ=America/New_York date +%F`. The edition id is <date>-daily. If editions/<id>.json already exists, stop and report that today's story is done.
 2. Read the titles and topics of the last seven files in editions/ so you don't repeat a story.
-3. Search the outlets in CLAUDE.md for marketing and marketing technology news published in the last 36 hours. Shortlist five candidates with their sources.
+3. Build the candidate list as CLAUDE.md describes, starting with Techmeme and the trade outlets' newest articles. Shortlist five candidates with the outlets that covered each one and when it was first reported.
 4. Pick the story with the most reach and consequence, using the ranking in CLAUDE.md. When two candidates are close, prefer the one on a different topic from yesterday's.
-5. Open the original announcement and at least one independent report. Look for a verbatim quote, the original X post from the company or a named expert, and a YouTube video that explains the change.
+5. Open the original announcement and at least one independent report. Take at least one verbatim quote from a named person. Search for the original X post and a YouTube video as CLAUDE.md describes, and add them to the sections they support.
 6. Write the edition.
    - Use 450 to 700 words across the sections.
    - Write three or four sections. The first says what happened, who did it and when. The middle ones explain how it works and who it affects. The last covers what is still unknown or what comes next.
