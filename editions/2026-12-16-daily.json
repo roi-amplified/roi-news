@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-16-daily",
+  "edition": "daily",
+  "date": "2026-12-16",
+  "title": "Google says its December 2026 core update began two weeks ago",
+  "dek": "Google confirmed on December 16 that the December 2026 core update started rolling out on December 2. Ranking shifts site owners saw this month may be part of it.",
+  "topic": "AI search & SEO",
+  "summary": [
+    "Google says its December 2026 core update, a broad change to how it ranks pages, started on December 2 but was only confirmed on December 16.",
+    "The rollout may take up to three weeks, so it could finish around December 23, by Google's own estimate.",
+    "Hold off on big site changes until the update is complete, then compare Search Console data with the weeks before December 2."
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "Google says its December 2026 core update started rolling out on December 2, 2026. A core update is a broad change to the systems that decide which pages rank in Google Search. Google did not say the rollout had begun until December 16, when it added a dated entry to its [Search Status Dashboard](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), the page where it logs ranking updates and outages.",
+        "That entry reads: \"Released the December 2026 core update on December 2, 2026.\" Google says the rollout may take up to three weeks and applies to all locations and languages where Google Search is available. Barry Schwartz of [Search Engine Roundtable](https://www.seroundtable.com/google-december-2026-core-update-42666.html) was first to report the confirmation, and [Search Engine Journal](https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/) and [PPC Land](https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/) followed the same day."
+      ],
+      "quote": {
+        "text": "We did see a lot of chatter and volatility follow after December 11th that went through the weekend.",
+        "speaker": "Barry Schwartz, executive editor, Search Engine Roundtable",
+        "source": 2
+      }
+    },
+    {
+      "heading": "Why the timing is unusual",
+      "paragraphs": [
+        "Google took the unusual step of announcing this update in advance. On November 24, the same day it marked the November 2026 core update complete, Google posted that a December update was coming but gave no start date, according to [Search Engine Roundtable's report at the time](https://www.seroundtable.com/google-december-2026-core-update-42615.html). A Google spokesperson told the outlet then that the company would \"announce it as usual the day it starts rolling out.\"",
+        "That did not happen. PPC Land notes the confirmation came 14 days after the date Google gives for the release. Search Engine Journal points out that earlier 2026 core update entries appeared within minutes of their start times, and Google has not explained the gap. Google also ran a separate December 2026 spam update from December 8 to December 9, so two ranking changes overlapped. Schwartz wrote that Google \"announced the December spam update but forgot to announce the December core update.\""
+      ]
+    },
+    {
+      "heading": "What it targets and who is affected",
+      "paragraphs": [
+        "In its November 24 notice, Google said the update focuses on how its systems understand and rank relevant content, including longer and more complex questions. It also covers personalized results for people who have personalization turned on in their Google account, according to the [Search Status Dashboard](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X).",
+        "Core updates affect every kind of site, from law firms and clinics to software companies and local service businesses. A ranking drop during the rollout is not by itself a sign that a site did something wrong. Because personalization is part of this update, PPC Land suggests rank tracking tools may show less movement than Search Console, Google's free report on how a site performs in search."
+      ]
+    },
+    {
+      "heading": "What comes next",
+      "paragraphs": [
+        "Counting three weeks from December 2, the rollout could finish by December 23. PPC Land reports that a post from Google Search Central on X put completion at one to two weeks from December 16, which would push it as late as December 30. Google says it will update its ranking release history page when the rollout ends.",
+        "Search Engine Journal notes Google's standing advice: wait at least a week after an update finishes before comparing Search Console data with a period before it started. This is Google's fourth core update of 2026, according to Search Engine Journal."
+      ],
+      "tweet": "https://x.com/googlesearchc/status/2133241588738617709"
+    }
+  ],
+  "why_it_matters": "If your organic traffic or leads moved in early December, this update is a likely cause, and you may have been chasing a problem that was really a ranking change. Do not rewrite pages or cut budgets while the rollout is still running. Once Google marks it complete, compare Search Console clicks and positions for your key pages against the two weeks before December 2, and ask whoever runs your SEO to explain any page that lost ground.",
+  "sources": [
+    { "publisher": "Google Search Status Dashboard", "title": "December 2026 core update", "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X", "date": "2026-12-16" },
+    { "publisher": "Search Engine Roundtable", "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago", "url": "https://www.seroundtable.com/google-december-2026-core-update-42666.html", "date": "2026-12-16" },
+    { "publisher": "Search Engine Journal", "title": "Google's December Core Update Rolling Out. It Started On Dec. 2", "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/", "date": "2026-12-16" },
+    { "publisher": "PPC Land", "title": "Google started its December core update 14 days before saying so", "url": "https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/", "date": "2026-12-16" },
+    { "publisher": "Search Engine Roundtable", "title": "Google December 2026 Core Update Preannounced - Complex Queries & Personalization", "url": "https://www.seroundtable.com/google-december-2026-core-update-42615.html", "date": "2026-11-24" }
+  ],
+  "seo": {
+    "meta_description": "Google says its December 2026 core update began December 2 and may take up to three weeks. What changed, who is affected and what site owners should check.",
+    "focus_keyword": "December 2026 core update"
+  },
+  "publishable": true,
+  "reason": ""
+}
