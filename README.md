@@ -1,6 +1,6 @@
 # ROI Amplified News
 
-Daily marketing news for [ROI Amplified](https://roiamplified.com), written by the ROI News Desk, two Claude scheduled tasks on Alfonso's claude.ai account.
+Daily marketing news for [ROI Amplified](https://roiamplified.com), written by the ROI News Desk, two Claude scheduled tasks in the ROI Amplified claude.ai account (alfonso@roiamplified.com, Roiamplified organization), environment “ROI News”.
 
 | Task | When | Instructions |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ The staging site, staging41.roiamplified.com, downloads this repository every ho
 ## Editing and control
 
 - Change the editorial rules or the daily and weekly steps by editing CLAUDE.md or the files in prompts/. The tasks read them on every run.
-- Pause, resume or run a task now at [claude.ai/code/routines](https://claude.ai/code/routines).
+- Pause, resume or run a task now at [claude.ai/code/routines](https://claude.ai/code/routines), signed in to the ROI account: Story of the day (trig_01H9uQcw9DbZETmSdvLZTVe3) and Week in review (trig_012RZQQDqSrES8pDihNoi3JM). The earlier copies in Alfonso’s personal Claude account are paused.
 - Edit a published story in WordPress. The site keeps your edit until the edition file here changes again.
 - Remove a story by moving it to the trash in WordPress. The importer leaves trashed stories alone.
 - Import by hand on the server with `wp roi-news pull`.
