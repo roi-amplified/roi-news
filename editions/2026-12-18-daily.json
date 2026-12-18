@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-18-daily",
+  "edition": "daily",
+  "date": "2026-12-18",
+  "title": "Google Search sign-in now required for results past page three",
+  "dek": "Signed-out desktop searchers now stop at about 30 results. Google says it is fighting spam and abuse, and SEO rank-tracking tools are scrambling to keep up.",
+  "topic": "AI search & SEO",
+  "summary": [
+    "Since December 16, 2026, Google asks signed-out desktop users to sign in before it shows page four of search results, according to Search Engine Roundtable and DataForSEO.",
+    "Google told Android Authority it regularly takes steps to protect its services from spam and abuse.",
+    "Rank-tracking tools that check Google while signed out lost data past position 30, and several are rolling out fixes."
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "Google Search now asks people who are not signed in to a Google account to sign in before it shows results beyond page three, about the first 30 results. Barry Schwartz of [Search Engine Roundtable](https://www.seroundtable.com/google-search-login-30-results-42783.html) first reported the change on December 16, 2026, citing the rank-tracking company Accuranker, which dates it to that day. The prompt reads \"Sign in to verify you're a human and see more results.\"",
+        "[DataForSEO](https://dataforseo.com/update/google-serp-results-limited-to-3-pages), which sells search results data to SEO software makers, says the restriction took effect at midnight UTC on December 16 and is no longer limited to testing. It says Google made the change without notice and has not said how long it will last.",
+        "A Google spokesperson confirmed the requirement to [Android Authority](https://www.androidauthority.com/google-search-account-comment-3747661/) and said the company regularly takes steps to protect its services from spam and abuse. According to Android Authority, Google points to large-scale automated scraping and says most people find what they need on the first page."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2133303482639622209"
+    },
+    {
+      "heading": "Who it affects",
+      "paragraphs": [
+        "The wall applies to desktop browsers. Search Engine Roundtable says mobile search is not affected, and [Android Police](https://www.androidpolice.com/google-is-ending-unrestricted-anonymous-search-after-decades/) reports that private and Incognito windows in Chrome and Edge hit the same prompt. Its writer also saw the prompt sooner after opening many sites in one session.",
+        "Most searchers will not notice. The bigger effect is on SEO tools. Rank trackers, the software that reports where a website ranks for each keyword, usually check Google while signed out and often track the top 100 results. [Business Today](https://www.businesstoday.in/technology/news/story/google-search-asks-you-to-sign-in-after-30-results-what-happens-if-you-dont-574168-2026-12-18) reports that some tools now show stale positions for pages ranked below 30.",
+        "Tool makers reacted unevenly, according to Search Engine Roundtable. Semrush said its position tracking was working as normal and later restored some research data, while Keyword.com said it did not yet have a fix and SerpApi reported intermittent failures past position 30. DataForSEO says it found a solution late on December 17 and again returns data beyond 30 results."
+      ],
+      "tweet": "https://x.com/dataforseo/status/2133247581224595628"
+    },
+    {
+      "heading": "How Google got here",
+      "paragraphs": [
+        "Google has tested sign-in prompts for months. In November, [Search Engine Roundtable reported](https://www.seroundtable.com/google-sign-in-protections-after-first-search-42557.html) a test that asked some users to sign in right after their first search, and Google's Rajan Patel responded on X that it might be a test. Schwartz links the new wall to Google's wider push against scrapers and AI bots that copy its results, rather than to rank trackers in particular."
+      ],
+      "quote": {
+        "text": "I don't believe it's meant to happen on the first page of results like this but we may be testing something here",
+        "speaker": "Rajan Patel, Google, on the November sign-in test",
+        "source": 6
+      }
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Google has not published a blog post or help page about the change, so its full scope is unclear. Android Police says it is not known whether the wall will reach mobile search on Android or iOS. It is also unclear whether tools that have restored deeper data will keep working if Google tightens the wall further."
+      ]
+    }
+  ],
+  "why_it_matters": "Your customers will barely notice this, but your SEO reports might. If a keyword report suddenly shows pages dropping out of the top 100, or positions below 30 that have not moved in days, the tool may have lost access rather than your site losing rankings. Before you react to a ranking drop this month, check your rank tracker's status notes and compare against Google Search Console, which shows real positions from Google's own data.",
+  "sources": [
+    { "publisher": "Search Engine Roundtable", "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools", "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html", "date": "2026-12-16" },
+    { "publisher": "Android Authority", "title": "Google confirms sign-in requirement for extensive search results, blames scraping", "url": "https://www.androidauthority.com/google-search-account-comment-3747661/", "date": "2026-12-17" },
+    { "publisher": "DataForSEO", "title": "Google Limits SERP to 3 Pages: What It Means for SERP API Users", "url": "https://dataforseo.com/update/google-serp-results-limited-to-3-pages", "date": "2026-12-16" },
+    { "publisher": "Android Police", "title": "Google is ending unrestricted anonymous search after decades", "url": "https://www.androidpolice.com/google-is-ending-unrestricted-anonymous-search-after-decades/", "date": "2026-12-17" },
+    { "publisher": "Business Today", "title": "Google Search asks you to sign in after 30 results: What happens if you don't?", "url": "https://www.businesstoday.in/technology/news/story/google-search-asks-you-to-sign-in-after-30-results-what-happens-if-you-dont-574168-2026-12-18", "date": "2026-12-18" },
+    { "publisher": "Search Engine Roundtable", "title": "Google Tests Sign In Protections After First Search To Block Scrapers", "url": "https://www.seroundtable.com/google-sign-in-protections-after-first-search-42557.html", "date": "2026-11-17" }
+  ],
+  "seo": {
+    "meta_description": "Google Search sign-in is now required for signed-out desktop users to see results past page three, cutting rank trackers off at about 30 results.",
+    "focus_keyword": "Google Search sign-in"
+  },
+  "publishable": true,
+  "reason": ""
+}
