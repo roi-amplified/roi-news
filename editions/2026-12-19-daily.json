@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-19-daily",
+  "edition": "daily",
+  "date": "2026-12-19",
+  "title": "Meta will let Muse AI chats shape Facebook and Instagram ads",
+  "dek": "A new Muse Interests connector shares a summary of what people tell Meta's AI agent with Facebook and Instagram. Meta says ad use starts no earlier than March 31, 2027.",
+  "topic": "Paid media",
+  "summary": [
+    "Meta announced on December 18, 2026 an optional Interests connector that lets its Muse AI agent share a summary of a person's interests and shopping preferences with Facebook and Instagram.",
+    "Meta says the setting is on by default for new users and that it will not use the data to personalize ads before March 31, 2027.",
+    "Meta's AI products head told Axios the company does not yet know how valuable the feature will be for people or for its business."
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "Meta is adding a feature called Interests to Muse, the personal AI agent it launched in September. Muse is an assistant that can chat, shop and run errands for people. In [Meta's announcement](https://muse.ai/blog/muse-interests-connector) on December 18, 2026, the company describes Interests as \"an optional new connector that enables Muse to share your interests with Meta's other apps,\" including Facebook and Instagram.",
+        "Ina Fried of [Axios](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy) first reported the change after speaking with Vishal Shah, who leads AI products at Meta. [MacRumors](https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/) and [Digital Trends](https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/) followed with their own reports. Meta says Interests is rolling out over the coming days and will be available in most regions."
+      ],
+      "tweet": "https://x.com/inafried/status/2134076583250112824"
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "When Interests is on, Muse writes a summary of a person's interests and shopping preferences based on their conversations. Meta says \"only that summary, not your entire conversation,\" goes to the profiles in that person's Meta account. Meta's example is a user who talks about hiking and then sees more Reels about scenic trails and ads for hiking gear.",
+        "People can view the summary in Muse settings, ask Muse to edit or remove an interest, set rules for what may be shared, or disconnect it. Meta says highly personal information is excluded, and MacRumors reports that sensitive topics such as political beliefs and sexual orientation are filtered out.",
+        "The default matters. Meta says Interests \"is enabled for new users by default.\" According to MacRumors, existing Muse users will have to opt in, and the default applies to new users who already have other profiles in their Meta account. Shah told Axios that switching the connector off stops sharing from new chats, but Meta can keep using information it has already received."
+      ],
+      "quote": {
+        "text": "We don't yet know how valuable this will be for people. We don't yet know how valuable it will be for the business.",
+        "speaker": "Vishal Shah, head of AI products at Meta, speaking to Axios",
+        "source": 5
+      }
+    },
+    {
+      "heading": "Who it affects",
+      "paragraphs": [
+        "For advertisers, this is a new signal feeding Meta's ad system, not a new targeting option to pick in Ads Manager. Meta's post does not describe any advertiser controls or reporting tied to Interests. In practice, the summaries would help Meta's automated delivery decide who sees which ads, much as its algorithms already use activity on Facebook and Instagram.",
+        "The change also marks a shift for Muse. Digital Trends notes that when Muse launched in September, Meta said conversations would stay out of its ad systems. According to [Business Upturn](https://businessupturn.com/technology/meta-will-start-sharing-what-people-tell-its-muse-agent-with-facebook-and-instagram/), Shah said Meta remains committed to Muse acting on behalf of its users."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Meta says it \"will not use it to personalize ads any earlier than March 31.\" MacRumors reports that Meta has not given a firm date for when ad use begins. Shah told Axios that Meta has no current plans to put ads inside Muse itself but did not rule it out, and that the company is also looking at subscriptions and commerce.",
+        "Shah also declined to promise that people who do not share their interests will get the same features, pricing and usage limits as those who do, according to Axios. Meta says the first version will change in the coming weeks based on feedback from partners and users, and it is not yet clear how Interests will work with a confidential version of Muse that Meta is testing."
+      ]
+    }
+  ],
+  "why_it_matters": "Meta's ad system is about to learn what people say they want to buy, in their own words, and that should make broad targeting and Advantage+ campaigns sharper for businesses whose customers use Muse. Nothing changes in your account before March 31, 2027, so there is time to prepare. Check that your Meta campaigns carry clear product and service information in the ad copy, catalog and landing pages, because Meta's automation can only match a stated interest to an offer it can understand.",
+  "sources": [
+    { "publisher": "Meta", "title": "Introducing the Muse Interests Connector", "url": "https://muse.ai/blog/muse-interests-connector", "date": "2026-12-18" },
+    { "publisher": "Axios", "title": "Meta's AI ambitions circle back to advertising", "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy", "date": "2026-12-19" },
+    { "publisher": "MacRumors", "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads", "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/", "date": "2026-12-18" },
+    { "publisher": "Digital Trends", "title": "Meta's Muse will soon share what it knows about you with Facebook and Instagram", "url": "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/", "date": "2026-12-19" },
+    { "publisher": "Business Upturn", "title": "Meta will start sharing what people tell its Muse agent with Facebook and Instagram", "url": "https://businessupturn.com/technology/meta-will-start-sharing-what-people-tell-its-muse-agent-with-facebook-and-instagram/", "date": "2026-12-19" }
+  ],
+  "seo": {
+    "meta_description": "Meta's new Muse Interests connector shares a summary of AI chats with Facebook and Instagram for ad personalization starting no earlier than March 31, 2027.",
+    "focus_keyword": "Muse Interests connector"
+  },
+  "publishable": true,
+  "reason": ""
+}
