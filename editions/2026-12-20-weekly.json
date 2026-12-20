@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-20-weekly",
+  "edition": "weekly",
+  "date": "2026-12-20",
+  "title": "Week in review: Google tightens search as AI moves into marketing",
+  "dek": "Google closed one core update, scheduled another and walled off deep search results, while Meta and OpenAI pushed AI further into how ads are targeted and made.",
+  "topic": "AI search & SEO",
+  "summary": [
+    "Google finished its December core update on December 18 and has already scheduled a January 2027 core update focused on fresh content.",
+    "Signed-out searchers now hit a sign-in page after 30 results, and Google agreed to a $1 billion FTC settlement that adds an AI-free Search option for kids.",
+    "Meta will use Muse AI chats to shape ads from no earlier than March 31, 2027, and OpenAI launched ChatGPT for Marketing with links to HubSpot, Canva and Shopify."
+  ],
+  "sections": [
+    {
+      "heading": "Google finishes its December core update and schedules another for January",
+      "story": "2026-12-16-daily",
+      "paragraphs": [
+        "Google said its December 2026 core update, a broad change to how it ranks pages, [finished rolling out on December 18](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), 16 days after it began on December 2. Google did not confirm the start until December 16, [according to Search Engine Roundtable](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html). That same day, Google [preannounced a January 2027 core update](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) that it says will change how its systems judge content, including how fresh it is, especially for longer and more complex questions. Google gave no start date. [Search Engine Journal notes](https://www.searchenginejournal.com/google-january-2027-core-update/601905/) that an early January start would make it the third core update since November.",
+        "For a small business, this means two ranking shake-ups back to back, with little time to read the first one. The next two weeks are the window to compare Search Console clicks and positions from December 2 to 18 with the weeks before, because January may blur the picture. The focus on freshness is a reason to review pages with dates, prices, hours and service details that may have gone stale, especially pages that answer detailed customer questions."
+      ],
+      "tweet": "https://x.com/googlesearchc/status/2133867685780107377",
+      "video": "https://www.youtube.com/watch?v=Ga5Db5BMXxI"
+    },
+    {
+      "heading": "Google puts search results past page three behind a sign-in",
+      "story": "2026-12-18-daily",
+      "paragraphs": [
+        "Since December 16, signed-out searchers who try to go past the 30th result see a \"Sign in to continue\" page, [according to Search Engine Journal](https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/). Rank-tracking tools that check Google while signed out lost positions 31 to 100. Keyword.com stopped selling top-100 tracking and will show \"> 30\" for those keywords from December 29, while AccuRanker said on December 17 that it had resumed fetching deeper pages for now, the outlet reports. A day later, Google [voluntarily dismissed its lawsuit against SerpApi](https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html), a company that sells scraped search results, after two court losses, Search Engine Roundtable reports. Google can refile the claims.",
+        "Customers rarely scroll past page three, so this mostly affects reporting rather than leads. Expect rank reports to thin out below position 30, and treat sudden drops there with suspicion. Google Search Console remains the reliable record of where your pages actually appear, and positions 1 to 30 are where nearly all the clicks happen anyway."
+      ],
+      "quote": {
+        "text": "voluntary dismissal is an admission that the case never had merit.",
+        "speaker": "Julien Khaleghy, founder and CEO, SerpApi",
+        "source": 5
+      }
+    },
+    {
+      "heading": "Google agrees to a $1 billion FTC settlement and an AI-free Search option for kids",
+      "story": "2026-12-17-daily",
+      "paragraphs": [
+        "Google will pay $1 billion to settle charges that it turned on its Gemini chatbot for children under 13 without parental consent, [the FTC said on December 16](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law). The FTC calls it the largest penalty ever under COPPA, the federal rule that protects children's privacy online. The order requires Google to let parents and schools switch kids to a Web mode of Search with no Gemini-powered chat, and to offer users under 13 a version without AI chatbot modes. A federal judge in Northern California still has to approve it.",
+        "Most advertisers will see no change in their accounts. For businesses that market to families, schools or teens, part of the audience will soon see plain web results with no AI answers, so classic organic rankings keep their value. The record penalty is also a reminder to check whether your website or forms could collect information from children under 13 without consent."
+      ],
+      "quote": {
+        "text": "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.",
+        "speaker": "Christopher Mufarrige, Director, FTC Bureau of Consumer Protection",
+        "source": 6
+      }
+    },
+    {
+      "heading": "Meta says Muse AI chats will shape Facebook and Instagram ads",
+      "story": "2026-12-19-daily",
+      "paragraphs": [
+        "Meta [announced on December 18](https://muse.ai/blog/muse-interests-connector) an Interests connector that lets its Muse AI agent share a summary of a person's interests and shopping preferences, not full conversations, with their Facebook and Instagram profiles. Meta says the setting is on by default for new users and can be switched off at any time, and that it will not use the data to personalize ads before March 31, 2027. [MacRumors reports](https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/), citing Axios, that sensitive topics such as political beliefs are filtered out and that Meta may keep what it already collected after a person turns the setting off.",
+        "This gives Meta's ad system people's own words about what they want to buy. Businesses that rely on broad targeting and Advantage+, Meta's automated campaigns, could see sharper matching from spring 2027. Nothing changes before then, but clear product and service details in ads, catalogs and landing pages will help Meta's automation connect a stated interest to your offer."
+      ]
+    },
+    {
+      "heading": "OpenAI launches ChatGPT for Marketing with links to HubSpot, Canva and Shopify",
+      "paragraphs": [
+        "OpenAI [launched ChatGPT for Marketing on December 18](https://openai.com/index/market-beyond-your-means/), a set of tools that builds a brand profile from a team's guidelines, audience notes and past campaigns, then uses it for research, campaign plans and creative. A Marketing plugin connects ChatGPT to nearly 50 tools, including Canva, HubSpot, Salesforce, Shopify and Mailchimp, [Adweek reports](https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/). It is rolling out on the Plus, Pro, Business, Enterprise and Edu plans but not on Go or Free, and [CMSWire notes](https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/) that Adobe released two plugins for it at launch.",
+        "For a small marketing team, this puts briefs, drafts and reporting in one place, connected to the CRM and design tools it already uses. It is worth a trial, with two cautions. [PPC Land reports](https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/) that content on Plus and Pro plans, including data from connected apps, may be used to train OpenAI's models unless users opt out, while Business and Enterprise data is not used by default. And every draft still needs a human check before it reaches a customer."
+      ],
+      "quote": {
+        "text": "Building a campaign used to take about one-two hours; now it takes under ten minutes.",
+        "speaker": "Rima Mattok, Demand Generation Director, Taboola",
+        "source": 9
+      }
+    }
+  ],
+  "why_it_matters": "The decision this week is whether to lock in a clean SEO baseline before January. The December core update is done, a January update aimed at fresh content is coming, and rank trackers are losing data below position 30, so your numbers will only get harder to read. This week, export Search Console clicks and positions for your top 20 pages from November 1 to December 18, then update the dates, prices and service details on the pages that answer your customers' most detailed questions.",
+  "watch_next": "Google says its January 2027 core update will be released in January, with no date yet, so watch the Search Status Dashboard in the first week of the month. Keyword.com starts showing \"> 30\" for keywords below position 30 on December 29, and other rank trackers may follow. The FTC order against Google still needs a federal judge's signature, and Meta says it will refine the Muse Interests connector in the coming weeks.",
+  "sources": [
+    { "publisher": "Google Search Status Dashboard", "title": "December 2026 core update", "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X", "date": "2026-12-18" },
+    { "publisher": "Search Engine Roundtable", "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries", "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html", "date": "2026-12-16" },
+    { "publisher": "Search Engine Journal", "title": "Google Announces January Core Update With December's Still Rolling Out", "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/", "date": "2026-12-16" },
+    { "publisher": "Search Engine Journal", "title": "Google's Sign-In Wall Stops Some Rank Checks At Position 30", "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/", "date": "2026-12-16" },
+    { "publisher": "Search Engine Roundtable", "title": "Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks", "url": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html", "date": "2026-12-18" },
+    { "publisher": "Federal Trade Commission", "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children", "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law", "date": "2026-12-16" },
+    { "publisher": "Meta", "title": "Introducing the Muse Interests Connector", "url": "https://muse.ai/blog/muse-interests-connector", "date": "2026-12-18" },
+    { "publisher": "MacRumors", "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads", "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/", "date": "2026-12-18" },
+    { "publisher": "OpenAI", "title": "Market beyond your means", "url": "https://openai.com/index/market-beyond-your-means/", "date": "2026-12-18" },
+    { "publisher": "Adweek", "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department", "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/", "date": "2026-12-18" },
+    { "publisher": "CMSWire", "title": "OpenAI Launches ChatGPT for Marketing With Plugin for HubSpot, Canva and More", "url": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/", "date": "2026-12-18" },
+    { "publisher": "PPC Land", "title": "OpenAI takes ChatGPT into marketing as Anthropic exposes $390 army job ads", "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/", "date": "2026-12-19" },
+    { "publisher": "Search Engine Roundtable", "title": "Google December 2026 Core Update Has Completed Rolling Out", "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html", "date": "2026-12-18" }
+  ],
+  "seo": {
+    "meta_description": "Marketing week in review: Google's core update ends and another is set for January, search gets a sign-in wall, and Meta and OpenAI push AI into ads.",
+    "focus_keyword": "core update"
+  },
+  "publishable": true,
+  "reason": ""
+}
