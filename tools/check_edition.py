@@ -76,6 +76,31 @@ def check_sections(edition, editions_dir, problems):
         problems.append("use one YouTube video per edition at most")
     if tweets > 3:
         problems.append("too many X posts, keep the strongest two or three")
+    check_stats(edition, problems)
+
+
+def check_stats(edition, problems):
+    """stats are optional: up to three, each stated word for word in the sections and tied to a source."""
+    stats = edition.get("stats")
+    if stats is None:
+        return
+    sources = edition.get("sources") or []
+    if not isinstance(stats, list) or len(stats) > 3:
+        problems.append("stats must be a list of at most three")
+        return
+    text = " ".join(LINK.sub(r"\1", p) for s in edition.get("sections") or [] for p in s.get("paragraphs") or []).lower()
+    for number, stat in enumerate(stats, start=1):
+        where = f"stat {number}"
+        value = str(stat.get("value") or "")
+        label = str(stat.get("label") or "")
+        if not value or not re.search(r"\d", value) or len(value) > 16:
+            problems.append(f"{where}: value needs a number and 16 characters or fewer")
+        elif value.lower() not in text:
+            problems.append(f"{where}: value '{value}' must appear word for word in the sections")
+        if not label or len(label.split()) > 10:
+            problems.append(f"{where}: label needs 1 to 10 words")
+        if not isinstance(stat.get("source"), int) or not 1 <= stat["source"] <= len(sources):
+            problems.append(f"{where}: source must be a source number from 1 to {len(sources)}")
 
 
 def check(path):

@@ -11,6 +11,7 @@ Runs Sunday. CLAUDE.md sets the voice, sourcing, embed and file rules.
    - Write a dek of one or two sentences on that thread.
    - Give each story its own section. The heading names the company and the change. Write one news paragraph, then one paragraph on what it means for a small or mid-size business. When the story ran as a daily, set `story` to that daily's id.
    - Use 700 to 1,200 words in total, with at most two X posts and one video across the edition.
+   - Give the week's most telling numbers as `stats`, at most three across the edition, and keep at least one quote to 30 words or fewer, as CLAUDE.md describes.
    - Set `topic` to the topic most of the week's stories share, or "Industry" when they are spread out.
    - Make `why_it_matters` the one decision a business owner should make this week.
    - Make `watch_next` what is scheduled or expected next week, with dates when they are known.

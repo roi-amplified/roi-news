@@ -55,13 +55,15 @@ Skip a story the last seven editions already covered unless something material c
 - A quote must be the verbatim words of a named person, taken from a source you list, with that source's number. Never put a paraphrase in quotation marks.
 - Never guess or build a URL. Every link, X post and YouTube video must come from a page or search result you saw in this run.
 
-## Quotes, X posts and YouTube videos
+## Quotes, X posts, stats and YouTube videos
 
-Readers see these on the page as pull quotes, embedded posts and an embedded video, so look for all three on every story.
+Readers see these on the page as pull quotes, embedded posts and an embedded video. The ROI News short made from each edition shows them too: the quote is read aloud on a quote card, each X post appears as a post card, each source article appears as a screenshot of its headline, and each stat appears as a large number with its label and source. Look for all of them on every story.
 
 - Every publishable edition carries at least one verbatim quote from a named person. Good sources are the named author of the company's announcement, a spokesperson, a product lead, or an expert quoted in the coverage.
+- Keep at least one quote to 30 words or fewer and put it in the first section that has one, because the short reads that quote aloud. A longer quote still appears on the site.
 - Search for X posts with WebSearch, using queries such as site:x.com plus the company and the feature. Check these accounts first when they fit the topic: @searchliaison (Google Search Liaison), @adsliaison (Google Ads Liaison), @googlesearchc (Google Search Central), @rustybrick (Barry Schwartz), @lilyraynyc (Lily Ray), @glenngabe (Glenn Gabe), @aleyda (Aleyda Solis), @navahhopkins (Navah Hopkins) and @MattNavarra (Matt Navarra), plus the company's own account.
 - Add an X post when it is the original post from the company, its liaison, the reporter who broke the story or a well-known practitioner reacting with substance. Use the exact permalink from a search result or source page, https://x.com/<handle>/status/<id>. Never build a status URL yourself.
+- Add `stats` when the sources state numbers that matter to the story, up to three per edition. Write each value exactly as your sections state it, for example "$1 billion", "30 results", "nearly 50" or "16 days", and give it a plain label of 10 words or fewer that says what was counted. The value must appear in the section text, and its source must be the article that states it. Leave out dates, ages, version numbers and any figure you worked out yourself. When a story has no meaningful number, leave `stats` out.
 - Search for a video with site:youtube.com plus the company and the feature. Add one when it comes from the company involved, a trade outlet or a recognized practitioner, explains this specific change and was published in the last 30 days. Use https://www.youtube.com/watch?v=<id>, one video per edition at most.
 - Most widely covered stories have an X post worth embedding. Leave a post or video out only when nothing relevant exists, and never pad a story with loosely related ones.
 
@@ -89,6 +91,9 @@ Save each edition as editions/<id>.json. The id is YYYY-MM-DD-daily or YYYY-MM-D
   ],
   "why_it_matters": "Two to four sentences for a business owner, ending with one thing to check or do.",
   "watch_next": "Weekly only. What to watch next week.",
+  "stats": [
+    { "value": "$1 billion", "label": "Google's FTC settlement over children's privacy", "source": 2 }
+  ],
   "sources": [
     { "publisher": "Search Engine Land", "title": "Article title", "url": "https://searchengineland.com/...", "date": "2026-12-15" }
   ],
@@ -99,6 +104,7 @@ Save each edition as editions/<id>.json. The id is YYYY-MM-DD-daily or YYYY-MM-D
 ```
 
 - `quote`, `tweet` and `video` are optional in each section. `quote.source` is the 1-based position in `sources`.
+- `stats` is optional. `stats[].source` is the 1-based position in `sources`.
 - In a week in review, a section can also carry `"story": "<daily id>"` so the site links to our full story.
 - Topics are "AI search & SEO", "Paid media", "Social media", "CRM & martech", "Websites & analytics", "Email & automation" and "Industry".
 - When nothing in the window meets the bar, or the central claim cannot be confirmed, still write the file with `"publishable": false` and one sentence in `reason`. The site skips it.

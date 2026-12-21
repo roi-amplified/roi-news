@@ -70,6 +70,18 @@
   ],
   "why_it_matters": "The decision this week is whether to lock in a clean SEO baseline before January. The December core update is done, a January update aimed at fresh content is coming, and rank trackers are losing data below position 30, so your numbers will only get harder to read. This week, export Search Console clicks and positions for your top 20 pages from November 1 to December 18, then update the dates, prices and service details on the pages that answer your customers' most detailed questions.",
   "watch_next": "Google says its January 2027 core update will be released in January, with no date yet, so watch the Search Status Dashboard in the first week of the month. Keyword.com starts showing \"> 30\" for keywords below position 30 on December 29, and other rank trackers may follow. The FTC order against Google still needs a federal judge's signature, and Meta says it will refine the Muse Interests connector in the coming weeks.",
+  "stats": [
+    {
+      "value": "$1 billion",
+      "label": "Google's FTC settlement over Gemini and children's privacy",
+      "source": 6
+    },
+    {
+      "value": "nearly 50",
+      "label": "Tools the ChatGPT Marketing plugin connects to",
+      "source": 10
+    }
+  ],
   "sources": [
     { "publisher": "Google Search Status Dashboard", "title": "December 2026 core update", "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X", "date": "2026-12-18" },
     { "publisher": "Search Engine Roundtable", "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries", "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html", "date": "2026-12-16" },
