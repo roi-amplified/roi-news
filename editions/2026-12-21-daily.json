@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-21-daily",
+  "edition": "daily",
+  "date": "2026-12-21",
+  "title": "Google Cloud pulls post saying AI answers send fewer clicks to sites",
+  "dek": "A Google Cloud blog post said far fewer people click through to sources when AI answers the question. Google took it down after search reporters quoted it.",
+  "topic": "AI search & SEO",
+  "summary": [
+    "A December 15 Google Cloud blog post said AI answers mean far fewer people click through to source websites.",
+    "Google removed the post on December 20, after Search Engine Roundtable quoted it, and has not explained why.",
+    "The post also told sites to serve AI crawlers simple Markdown copies of their pages, advice Google Search has questioned."
+  ],
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "On December 15, 2026, Google Cloud published a blog post titled \"Is your website AI-crawler ready? How to optimize content so bots can read it.\" It was written by Vinod Muralidhar, a group product manager for Cloud CDN, Google's content delivery service, and Mike Hansen, an enterprise customer engineer, [according to Search Engine Roundtable](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html).",
+        "The post described the old deal between websites and search engines: bots index pages and send people back through links. It said AI answer engines now summarize page content directly, and that \"far fewer people click through to see the source,\" Search Engine Roundtable reported on December 20.",
+        "Later that day Google removed the post, and the page now returns an error. [PPC Land reports](https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/) that Google published no explanation."
+      ],
+      "quote": {
+        "text": "That contract is breaking.",
+        "speaker": "Vinod Muralidhar and Mike Hansen, Google Cloud",
+        "source": 1
+      },
+      "tweet": "https://x.com/glenngabe/status/2134661310642098283"
+    },
+    {
+      "heading": "Why the wording drew attention",
+      "paragraphs": [
+        "Google Search has said for more than a year that clicks have held steady as it added AI Overviews, the AI answers at the top of Google results. Search Engine Roundtable noted that Google has also called outside studies of falling click-through rates flawed.",
+        "PPC Land lists other Google statements that point the other way from the Cloud post. They include a February 2026 filing with the UK competition regulator saying total organic clicks from Search to publishers had \"not materially changed,\" and a December 9 claim by Liz Reid, who leads Google Search, that AI features send billions of clicks each week.",
+        "The Cloud post gave no figures for how much traffic has fallen, and it spoke about AI answer engines in general rather than Google's AI Overviews alone. It was written by a cloud product team that sells content delivery services, not by Google Search."
+      ]
+    },
+    {
+      "heading": "What the post told sites to do",
+      "paragraphs": [
+        "Most of the post was technical advice. According to [Search Engine Journal](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/), it argued that many AI crawlers cannot run the JavaScript that some sites need to display content, and can miss tables, prices and product specs.",
+        "Its fix was to serve AI crawlers a pre-rendered Markdown copy of each page, a plain-text format that keeps headings and lists, and to publish an llms.txt file, a short map of a site's content meant for AI tools. The post said Googlebot should still get normal HTML because Google Search does not use Markdown. It also said there is no public evidence yet that Markdown copies change how often AI answers cite a page, Search Engine Journal reports.",
+        "John Mueller of Google Search has been skeptical of the idea. Earlier this year he called it \"such a stupid idea\" on Bluesky, according to Search Engine Journal."
+      ],
+      "quote": {
+        "text": "For non-developer sites, I don't think this makes much sense, even with more agentic traffic in the future",
+        "speaker": "John Mueller, Google Search",
+        "source": 3
+      }
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Google has not said whether it removed the post because of the click statement, the Markdown advice or something else. The code the post promoted was still online on GitHub as of December 21, according to PPC Land.",
+        "It is also unclear whether Google Search will respond. Google's own reporting on AI clicks in Search Console remains limited, so site owners still cannot see exactly how often AI answers send people to them."
+      ]
+    }
+  ],
+  "why_it_matters": "This is the plainest statement yet from inside Google that AI answers keep people on the results page, even though Google pulled it. If organic search brings you leads, judge it by calls, forms and bookings rather than clicks alone, and expect fewer visits for simple questions. This week, compare your Search Console clicks and impressions for your top service pages against the same weeks last year to see whether the gap is growing.",
+  "sources": [
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "date": "2026-12-20"
+    },
+    {
+      "publisher": "PPC Land",
+      "title": "Google pulls Cloud post saying far fewer people click through to sources",
+      "url": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
+      "date": "2026-12-21"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots",
+      "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "date": "2026-12-20"
+    }
+  ],
+  "seo": {
+    "meta_description": "Google removed a Google Cloud blog post saying AI answers mean far fewer people click through to websites. What it said and what it means for your traffic.",
+    "focus_keyword": "Google Cloud blog post"
+  },
+  "publishable": true,
+  "reason": ""
+}
