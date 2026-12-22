@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-22-daily",
+  "edition": "daily",
+  "date": "2026-12-22",
+  "title": "ChatGPT ads barred beside sensitive health, legal and money topics",
+  "dek": "OpenAI's updated policy keeps ChatGPT ads away from talk of serious illness, eviction or debt in collections, even when the question is general. Routine questions can still carry ads.",
+  "topic": "Paid media",
+  "summary": [
+    "OpenAI updated its ad policy on December 21, 2026 to keep ads away from sensitive health, legal and financial topics in ChatGPT.",
+    "The rule covers general questions too, while routine ones such as how to file a tax return can still carry ads.",
+    "Approved US medical, legal and financial advertisers can still buy ads, and ad landing pages may not link to Instagram."
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "OpenAI updated the rules for ChatGPT ads on December 21, 2026. [Its ad policy](https://openai.com/policies/ad-policies/) now says ads will not appear beside content focused on sensitive health, legal or financial issues, \"even if the question is phrased generally or doesn't identify who is affected.\"",
+        "Barry Schwartz reported the edit the same day at [Search Engine Roundtable](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html). OpenAI's changelog, the list of edits at the bottom of the policy, calls the change a clarification of its existing safeguards.",
+        "The rules have moved in both directions this year. In April, OpenAI stopped blocking ads by default in conversations about medical, legal and financial advice. In August, it began permitting ads for legal services in the US. The new wording spells out where the limits still apply."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2135143843418779861"
+    },
+    {
+      "heading": "Which conversations are off limits",
+      "paragraphs": [
+        "[OpenAI's policy](https://openai.com/policies/ad-policies/) gives examples for each area. In health, it lists the diagnosis, treatment or impact of serious illness. In law, it lists eviction, deportation, detention and loss of custody. In finance, it lists being unable to afford essentials or repay debt, consumer debt in collections, and losing benefits or financial aid.",
+        "Routine questions are treated differently. OpenAI says someone asking how to file a tax return or renew a visa can still see ads. A passing mention of a sensitive subject does not rule an ad out on its own, and OpenAI says it looks at the content and the surrounding context.",
+        "The list of unsuitable contexts goes well beyond these three areas. It also includes political content, current disasters, mental health distress and requests for promotional content about alcohol, gambling or smoking."
+      ]
+    },
+    {
+      "heading": "What it means for medical, legal and financial advertisers",
+      "paragraphs": [
+        "The update concerns where ads appear. According to [PPC Land](https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/), the conditions for who can advertise in these fields did not change. Licensed legal professionals in the US can advertise and may have to prove their license. Selected US health and finance advertisers are approved case by case, in categories such as dental, vision, insurance and mortgages. Ads for credit repair and debt settlement are not allowed.",
+        "These fields have become a larger part of ChatGPT advertising. Financial services grew from 2% of US ChatGPT ad spending in April to 13% in August, and health and wellness grew from 1% to 5%, according to Sensor Tower data [reported by PPC Land](https://ppc.land/chatgpt-ads-pass-1bn-run-rate-as-financial-services-spend-triples/).",
+        "Some brands were cautious before this update. In June, Amy Winger of the agency VML told [Marketing Brew](https://www.marketingbrew.com/stories/chatgpt-is-opening-the-advertising-door-to-some-regulated-verticals-but-most-marketers-arent-crossing-the-threshold-yet) that finance clients were curious but wary of having their services recommended automatically.",
+        "One more rule reaches every advertiser. The policy says ad links and landing pages may not lead to Instagram or straight into a messaging chat, including through redirects. A business website can still offer messaging as a contact option."
+      ],
+      "quote": {
+        "text": "These are pretty considered purchases, and so making them a little bit more automatic is a little bit worrisome.",
+        "speaker": "Amy Winger, global client lead at VML, speaking in June 2026",
+        "source": 5
+      }
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "OpenAI has not said how its systems tell a routine question from a sensitive one, or how many ad placements the wording affects, according to [PPC Land](https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/). It also gave no reason for the timing. Advertisers cannot yet tell how much reach they stand to lose.",
+        "The ad business itself is growing quickly. Finance chief Sarah Friar said on December 3, 2026 that ChatGPT ads had reached a $3 billion annual pace, [The Next Web reported](https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar). That figure takes one day of sales, Cyber Monday, and projects it over a full year. OpenAI's policy says the types of advertising it supports may expand over time."
+      ],
+      "quote": {
+        "text": "It will take a bit for that to become a steady run rate.",
+        "speaker": "Sarah Friar, chief financial officer, OpenAI",
+        "source": 6
+      }
+    }
+  ],
+  "why_it_matters": "If you run a law firm, medical practice or financial business, ChatGPT ads may not reach people at the moment they describe an urgent problem. Eviction defense, custody and serious illness care are the clearest examples. Routine questions are the safer place to plan for, and search ads and your own website still matter for urgent needs. Before you fund a ChatGPT campaign, compare your main services with OpenAI's list of sensitive topics and check that no ad link or landing page leads to Instagram.",
+  "stats": [
+    { "value": "13%", "label": "Financial services' share of US ChatGPT ad spending in August", "source": 4 },
+    { "value": "5%", "label": "Health and wellness share of that spending in August", "source": 4 },
+    { "value": "$3 billion", "label": "ChatGPT ads' annual pace, based on one day's sales", "source": 6 }
+  ],
+  "sources": [
+    { "publisher": "OpenAI", "title": "Ad policies", "url": "https://openai.com/policies/ad-policies/", "date": "2026-12-21" },
+    { "publisher": "Search Engine Roundtable", "title": "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues", "url": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html", "date": "2026-12-21" },
+    { "publisher": "PPC Land", "title": "OpenAI bars ads beside debt and eviction talk, even when it isn't personal", "url": "https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/", "date": "2026-12-21" },
+    { "publisher": "PPC Land", "title": "ChatGPT ads pass $1bn run rate as financial services spend triples", "url": "https://ppc.land/chatgpt-ads-pass-1bn-run-rate-as-financial-services-spend-triples/", "date": "2026-09-03" },
+    { "publisher": "Marketing Brew", "title": "ChatGPT is making room for ads from regulated verticals—but marketers aren't ready to jump in at scale", "url": "https://www.marketingbrew.com/stories/chatgpt-is-opening-the-advertising-door-to-some-regulated-verticals-but-most-marketers-arent-crossing-the-threshold-yet", "date": "2026-06-17" },
+    { "publisher": "The Next Web", "title": "ChatGPT ads hit a $3bn run rate on Cyber Monday, OpenAI's CFO says", "url": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar", "date": "2026-12-07" }
+  ],
+  "seo": {
+    "meta_description": "OpenAI now keeps ChatGPT ads away from sensitive health, legal and financial topics. See which questions can still carry ads and what advertisers should check.",
+    "focus_keyword": "ChatGPT ads"
+  },
+  "publishable": true,
+  "reason": ""
+}
