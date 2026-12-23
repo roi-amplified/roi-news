@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-23-daily",
+  "edition": "daily",
+  "date": "2026-12-23",
+  "title": "Google tests new ads in AI Overviews and AI Mode, WSJ reports",
+  "dek": "The Wall Street Journal says Google wants more clicks on ads in AI Overviews and AI Mode, and plans a sponsored section where its Gemini AI explains why a product fits.",
+  "topic": "Paid media",
+  "summary": [
+    "Google is testing where ads sit inside AI answers, along with new text formats and product carousels, the Wall Street Journal reported on December 21, 2026.",
+    "A planned test called Intentional Discovery would have Gemini explain why an advertiser's product fits the question.",
+    "Google still does not report AI ad results separately, but the Journal says it plans to test a comparison with standard search."
+  ],
+  "sections": [
+    {
+      "heading": "What Google is testing",
+      "paragraphs": [
+        "Google is testing changes to the ads inside its AI search answers because people click on them less often, [the Wall Street Journal](https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1) reported late on December 21, 2026. We could not open the Journal's article, so the details here come from [Search Engine Roundtable's excerpts](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html) and other coverage of it.",
+        "The tests cover AI Overviews, the AI answers at the top of Google results, and AI Mode, Google's chat-style search. The Journal's sources say Google is trying different ad positions within an answer, new text formats and product carousels. It is also weighing how much of an ad should sound like Google and how much like the advertiser.",
+        "The money at stake is large. Google Search revenue grew 12% to $63 billion in the third quarter, chief business officer Philipp Schindler said on [Alphabet's October 28 earnings call](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx). He listed lower ad income from AI Mode among several reasons growth slowed from the quarter before. He also said Google was expanding ads in both AI products."
+      ],
+      "quote": {
+        "text": "Our ad experiments have shown promising results and we're now scaling ads within both AI Overviews and AI Mode to more users and more queries",
+        "speaker": "Philipp Schindler, chief business officer, Google",
+        "source": 3
+      }
+    },
+    {
+      "heading": "How Intentional Discovery would work",
+      "paragraphs": [
+        "The Journal also saw a Google slide deck describing a confidential test of a product called Intentional Discovery. It is aimed at people who want general advice and have not yet picked a product or brand.",
+        "The format would add a conversational section labeled \"Sponsored\" to the AI answer. Gemini, Google's AI model, would explain why an advertiser's product suits the question, then suggest follow-up questions that lead toward a purchase. For a headphone shopper, the text might say that a certain pair of earbuds is highly rated.",
+        "Google has talked publicly about a similar idea. On December 7, search and ads chief Nick Fox said a pilot of ads for early research questions had started in recent weeks, according to [Search Engine Journal](https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/). Nothing we read confirms that the two are the same test."
+      ],
+      "quote": {
+        "text": "We've never really had an ad product in search at the discovery level.",
+        "speaker": "Nick Fox, senior vice president of knowledge and information, Google",
+        "source": 4
+      },
+      "tweet": "https://x.com/thefox/status/2130365488631050428",
+      "video": "https://www.youtube.com/watch?v=7IN_lGBHG6E"
+    },
+    {
+      "heading": "What advertisers can control today",
+      "paragraphs": [
+        "Your ads may already appear in AI answers. [Google's help page](https://support.google.com/google-ads/answer/18826097) says existing Search, Shopping and Performance Max campaigns are eligible automatically, with no separate campaign or budget. Performance Max is the campaign type that runs across all of Google's ad space.",
+        "Keyword settings affect which questions you can reach. Exact and phrase match keywords can show when a search is clearly about buying, such as \"pool vacuum cleaners.\" Broader questions, such as why a pool has turned green, are open only to broad match, AI Max, Shopping and Performance Max.",
+        "Some ads already carry a short note written by Gemini. Google says advertisers cannot write, edit, approve or opt out of these notes, which can draw on public sources including your website. Negative keywords, the terms you block, still apply."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Google has not announced Intentional Discovery, and the coverage we read gives no start date, price or list of eligible advertisers. [SiliconANGLE](https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/) noted that it is unclear how the new formats differ from the AI ads Google already runs.",
+        "Reporting may change too. Google now mixes results from AI answers into regular campaign totals. The Journal says one planned test would let advertisers compare AI results with standard search. Another would give an ad credit when someone sees it, does not click and buys later."
+      ]
+    }
+  ],
+  "why_it_matters": "If you run Google Search, Shopping or Performance Max campaigns, some of your budget may already go to ads in AI answers, and your reports will not show how much. Google may soon write more of the words around those ads, using what your website says. If it also starts counting sales from people who never clicked, compare its numbers with your own leads and orders before raising a budget. This week, open your search terms report, look for long question-style searches, and add negative keywords for any that do not fit your business.",
+  "stats": [
+    { "value": "$63 billion", "label": "Google Search revenue in the third quarter of 2026", "source": 3 },
+    { "value": "12%", "label": "Google Search revenue growth from a year earlier", "source": 3 }
+  ],
+  "sources": [
+    { "publisher": "The Wall Street Journal", "title": "Google's AI-Powered Answers Are Squeezing Its Cash Cow Ad Business", "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1", "date": "2026-12-21" },
+    { "publisher": "Search Engine Roundtable", "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads", "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html", "date": "2026-12-22" },
+    { "publisher": "Alphabet Investor Relations", "title": "2026 Q3 Earnings Call", "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx", "date": "2026-10-28" },
+    { "publisher": "Fortune", "title": "Why Google's search chief insists AI is the 'best thing that's ever happened to search'", "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/", "date": "2026-12-07" },
+    { "publisher": "Search Engine Journal", "title": "Google Tests Ads For Early Research Questions In Search", "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/", "date": "2026-12-08" },
+    { "publisher": "Google Ads Help", "title": "About ads in AI-powered experiences in Google Search", "url": "https://support.google.com/google-ads/answer/18826097", "date": "2026-12-23" },
+    { "publisher": "SiliconANGLE", "title": "Google reportedly testing new advertising features in AI search results", "url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/", "date": "2026-12-22" }
+  ],
+  "seo": {
+    "meta_description": "Google is testing new ads in AI Overviews and AI Mode, the Wall Street Journal reports, including a sponsored section where Gemini explains a product.",
+    "focus_keyword": "ads in AI Overviews"
+  },
+  "publishable": true,
+  "reason": ""
+}
