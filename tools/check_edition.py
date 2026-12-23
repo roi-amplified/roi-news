@@ -17,6 +17,19 @@ TWEET = re.compile(r"^https://(x|twitter)\.com/[A-Za-z0-9_]{1,15}/status/\d+$")
 VIDEO = re.compile(r"^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 WORD_RANGE = {"daily": (400, 800), "weekly": (600, 1400)}
+# Agencies, consultants and other sellers of marketing services. CLAUDE.md rules them out as sources and embeds,
+# because they compete with ROI Amplified. Add domains and X handles here as new ones turn up.
+BLOCKED_DOMAINS = {
+    "neilpatel.com", "npdigital.com", "webfx.com", "singlegrain.com", "ignitevisibility.com",
+    "thriveagency.com", "disruptiveadvertising.com",
+}
+BLOCKED_X_HANDLES = {"neilpatel", "ericosiu"}
+
+
+def blocked_domain(url):
+    """The blocked domain a URL belongs to, or None."""
+    host = re.sub(r"^https?://", "", url).split("/")[0].split(":")[0].lower()
+    return next((domain for domain in BLOCKED_DOMAINS if host == domain or host.endswith("." + domain)), None)
 
 
 def word_count(text):
@@ -42,6 +55,8 @@ def check_sections(edition, editions_dir, problems):
                 links += 1
                 if not URL.match(url):
                     problems.append(f"{where}: link '{label}' has a malformed URL")
+                elif blocked_domain(url):
+                    problems.append(f"{where}: link '{label}' goes to {blocked_domain(url)}, which CLAUDE.md rules out")
         quote = section.get("quote")
         if quote:
             if not quote.get("text") or not quote.get("speaker"):
@@ -54,6 +69,8 @@ def check_sections(edition, editions_dir, problems):
             tweets += 1
             if not TWEET.match(section["tweet"]):
                 problems.append(f"{where}: tweet must be a post permalink like https://x.com/handle/status/123")
+            elif section["tweet"].split("/")[3].lower() in BLOCKED_X_HANDLES:
+                problems.append(f"{where}: the X post comes from @{section['tweet'].split('/')[3]}, which CLAUDE.md rules out")
         if section.get("video"):
             videos += 1
             if not VIDEO.match(section["video"]):
@@ -146,6 +163,8 @@ def check(path):
                 problems.append(f"source {number}: missing {field}")
         if source.get("url") and not URL.match(source["url"]):
             problems.append(f"source {number}: malformed URL")
+        elif source.get("url") and blocked_domain(source["url"]):
+            problems.append(f"source {number}: {blocked_domain(source['url'])} is an agency or consultant, which CLAUDE.md rules out")
         if source.get("date") and not DATE.match(source["date"]):
             problems.append(f"source {number}: date must be YYYY-MM-DD")
 
