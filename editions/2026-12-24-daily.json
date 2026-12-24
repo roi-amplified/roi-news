@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-24-daily",
+  "edition": "daily",
+  "date": "2026-12-24",
+  "title": "Google points new Smart campaigns to Performance Max",
+  "dek": "Google's help pages now send small advertisers to Performance Max for new campaigns. Existing Smart campaigns still run, with no end date given.",
+  "topic": "Paid media",
+  "summary": [
+    "Google's help pages now say Smart campaigns, its simplest ad type, \"have been upgraded to Performance Max\" and direct new campaigns there, as reported on December 23, 2026.",
+    "Existing Smart campaigns can still be managed, and Google has not published a deadline for moving them.",
+    "Performance Max depends more on conversion tracking, and Google says spend may be limited without it."
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "Google now tells advertisers to use Performance Max instead of starting a new Smart campaign. A note on [Google's Smart campaigns help page](https://support.google.com/google-ads/answer/7457632) says the campaigns \"have been upgraded to Performance Max\" and links to setup instructions for the newer type. [Search Engine Land](https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952) and [PPC Land](https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/) both reported the change on December 23, 2026.",
+        "Smart campaigns are the simplest way to advertise on Google. An owner picks a goal such as calls or store visits, writes an ad, chooses a few keyword themes and sets a budget. Google handles most of the rest. Performance Max is Google's automated campaign type that runs across all of its ad channels from one campaign.",
+        "PPC Land found the note on 14 of 16 English-language Smart campaign help pages it checked on December 23. The note does not say when the change took effect."
+      ]
+    },
+    {
+      "heading": "Existing campaigns keep running",
+      "paragraphs": [
+        "Anyone with a Smart campaign can still manage it, according to the help page. Search Engine Land reports that the updated page gives no deadline for moving existing campaigns.",
+        "Google had already closed one door. Since September 23, 2026, outside software that connects to Google Ads has not been able to create new Smart campaigns, under a change [Google announced on its developer blog](https://developers.google.com/ads/blog/posts/2026/06/changes-to-support-for-smart-campaigns) in June. That post also said existing campaigns would keep showing ads."
+      ],
+      "quote": {
+        "text": "You will still be able to update your existing Smart Campaigns, and they will continue to serve ads.",
+        "speaker": "Ben Karl, Google Advertising and Measurement Developer Relations team",
+        "source": 4
+      }
+    },
+    {
+      "heading": "What Performance Max asks for",
+      "paragraphs": [
+        "Performance Max leans on conversion tracking, which records when an ad leads to a call, form or sale. [Google's setup guide](https://support.google.com/google-ads/answer/10724896) says advertisers can launch without it, but the campaign's spend may be limited. PPC Land reports that Google's guidance cites at least 15 conversions over 30 days for stable results. A small local business may not reach that number quickly.",
+        "Results also take time to settle. Google says a new campaign may show a \"Learning\" status for up to 7 days. It advises judging performance over two weeks or two conversion cycles, whichever is longer. A conversion cycle is the usual time between an ad click and a sale or lead.",
+        "The setup asks for more material too. PPC Land lists text, images, videos and audience signals, which are hints about who your customers are, among the things an advertiser can supply."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "The new note does not say whether Google will convert existing Smart campaigns automatically, or when owners might lose the ability to run them. The help pages are also inconsistent. The main page still showed a \"Sign up for Smart campaigns\" button on December 24, 2026, below the note sending new campaigns elsewhere.",
+        "The move has been coming for more than two years. In August 2024, [Search Engine Roundtable](https://www.seroundtable.com/google-ads-migrating-smart-campaigns-to-performance-max-37853.html) reported on a Google support email telling an advertiser that Smart campaign features were moving into Performance Max. [Search Engine Land](https://searchengineland.com/google-phases-out-smart-campaigns-in-favor-of-performance-max-444794) reported that month that existing campaigns would be upgraded automatically, but the current help page still tells owners how to manage them.",
+        "Google does offer a conversion route for software developers. Its [technical guide](https://developers.google.com/google-ads/api/docs/smart-campaigns/migrate-to-performance-max) describes a tool that builds a paused Performance Max draft from a Smart campaign. Google tells developers to review the draft before turning it on, then pause the original so both do not run at once."
+      ]
+    }
+  ],
+  "why_it_matters": "If you run a Smart campaign, nothing has to change today, and there is no published deadline to rush toward. If you plan to start advertising on Google in 2027, expect to be steered to a campaign type that needs better tracking and more creative material. Without tracking, it is hard for you or Google to tell which clicks became customers. Open Google Ads, check whether any campaign is labeled Smart, and confirm that your calls and form submissions are recorded as conversions.",
+  "stats": [
+    { "value": "14 of 16", "label": "English Smart campaign help pages carrying the new note", "source": 3 },
+    { "value": "15 conversions", "label": "Minimum over 30 days cited for stable results", "source": 3 },
+    { "value": "7 days", "label": "Longest \"Learning\" status Google describes for new campaigns", "source": 5 }
+  ],
+  "sources": [
+    { "publisher": "Google Ads Help", "title": "About Smart campaigns benefits and features", "url": "https://support.google.com/google-ads/answer/7457632", "date": "2026-12-23" },
+    { "publisher": "Search Engine Land", "title": "Google Ads replaces Smart campaigns with Performance Max for new campaigns", "url": "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952", "date": "2026-12-23" },
+    { "publisher": "PPC Land", "title": "Google's easiest ad campaign now comes with a forwarding address", "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/", "date": "2026-12-23" },
+    { "publisher": "Google Ads Developer Blog", "title": "Changes to Support for Smart Campaigns in the Google Ads API", "url": "https://developers.google.com/ads/blog/posts/2026/06/changes-to-support-for-smart-campaigns", "date": "2026-06-23" },
+    { "publisher": "Google Ads Help", "title": "Create a Performance Max campaign", "url": "https://support.google.com/google-ads/answer/10724896", "date": "2026-12-24" },
+    { "publisher": "Search Engine Roundtable", "title": "Google Ads To Transition Smart Campaigns To Performance Max", "url": "https://www.seroundtable.com/google-ads-migrating-smart-campaigns-to-performance-max-37853.html", "date": "2024-08-07" }
+  ],
+  "seo": {
+    "meta_description": "Google now directs new Smart campaigns to Performance Max. Existing campaigns keep running with no deadline. See what small advertisers should check.",
+    "focus_keyword": "Smart campaigns"
+  },
+  "publishable": true,
+  "reason": ""
+}
