@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-25-daily",
+  "edition": "daily",
+  "date": "2026-12-25",
+  "title": "OpenAI explains how ChatGPT search ranks websites",
+  "dek": "A new help page names relevance, recency and intent as ChatGPT search ranking factors, and says a user's saved preferences can change what gets searched.",
+  "topic": "AI search & SEO",
+  "summary": [
+    "OpenAI's new help page says relevance, recency and intent can influence which websites ChatGPT search shows and how prominently.",
+    "ChatGPT's Memory can change the searches it runs, so two people asking the same question may see different results.",
+    "Websites must let OpenAI's search crawler in to be eligible, and OpenAI does not guarantee placement."
+  ],
+  "sections": [
+    {
+      "heading": "What OpenAI published",
+      "paragraphs": [
+        "OpenAI has posted [a help page on ChatGPT search ranking](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) that explains how the service picks and orders web results. ChatGPT search is the feature that looks things up on the web and links to its sources. [Search Engine Roundtable reported](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) on December 24, 2026 that the page went up the night before.",
+        "The page names three factors. Relevance is how closely a web page matches the subject of the search. Recency is how up to date the information is. Intent is how well a result helps the person do what they set out to do.",
+        "The factors themselves are not new. [Search Engine Journal notes](https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/) that all three already appeared on an OpenAI transparency page last updated on October 27. The new page adds definitions and examples, and OpenAI does not say that it changed how ranking works."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2136082287104061852"
+    },
+    {
+      "heading": "How the three factors work",
+      "paragraphs": [
+        "OpenAI's examples favor the page that answers the exact question. For a search about seasonal allergies, it says a page on that subject may rank higher than a general page about respiratory conditions. For someone asking how to renew a passport, a step-by-step guide may rank higher. For someone asking where to apply online, the form itself may come first.",
+        "Freshness matters more for some searches than others. OpenAI gives train delays and election results as cases where recent information may carry more weight.",
+        "OpenAI is not always the only one deciding the order. The page says ChatGPT search may work with other search providers, and their ranking systems can influence the order of links in the Sources panel, the list of related pages shown with an answer.",
+        "Search Engine Journal also pointed out something the list leaves out."
+      ],
+      "quote": {
+        "text": "The help page’s list has no element relating to the quality or authority of a website.",
+        "speaker": "Matt G. Southern, Senior News Writer, Search Engine Journal",
+        "source": 3
+      }
+    },
+    {
+      "heading": "Why two customers can see different results",
+      "paragraphs": [
+        "ChatGPT may turn one question into several searches. The conversation so far and the person's location can shape those searches. So can Memory, the setting that lets ChatGPT remember details about a user.",
+        "OpenAI's example is someone asking what to cook tonight. If ChatGPT remembers that the person prefers vegetarian meals, it might search for vegetarian dinner recipes. With Memory off, it might search for dinner recipes instead. OpenAI says the results are sometimes similar either way.",
+        "That affects any business owner who checks ChatGPT from a personal account, because the answer may reflect their own history. OpenAI suggests starting a Temporary Chat and choosing Unpersonalized, if the option appears, before the first message. That turns off Memory, custom instructions and plugins for the conversation. Location can still play a part."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "The page does not say how much each factor counts, name the other search providers or describe a way to track rankings.",
+        "Access is the clearest requirement. [OpenAI's main search help page](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) says a site must allow its crawler, OAI-SearchBot, to be eligible, and that placement is not guaranteed. [OpenAI's crawler documentation](https://developers.openai.com/api/docs/bots) says sites that opt out will not be shown in ChatGPT search answers, although they can still appear as navigational links. The same documentation treats GPTBot, the crawler tied to AI training, as a separate setting, so a site can block one and allow the other.",
+        "More detail could follow in Europe. The [European Commission designated ChatGPT](https://digital-strategy.ec.europa.eu/en/news/commission-designates-chatgpt-reddit-roblox-under-digital-services-act) a very large online search engine on August 31, 2026, and gave it until January 2027 to meet extra obligations. Search Engine Journal says those rules include openness about recommender systems. It adds that OpenAI's help page did not mention the law as of December 24."
+      ]
+    }
+  ],
+  "why_it_matters": "OpenAI's examples reward pages that answer one specific question clearly and stay current, which is work most businesses can do on the service pages they already have. Treat any single ChatGPT check as one person's view, since Memory and location can change the answer. This week, ask whoever runs your website to confirm that your robots.txt file and your hosting or security service both allow OAI-SearchBot.",
+  "sources": [
+    {
+      "publisher": "OpenAI",
+      "title": "ChatGPT search recommendation, ranking, and personalization",
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+      "date": "2026-12-23"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+      "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+      "date": "2026-12-24"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "date": "2026-12-24"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Searching the web with ChatGPT",
+      "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+      "date": "2026-12-23"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "date": "2026-12-25"
+    },
+    {
+      "publisher": "European Commission",
+      "title": "Commission designates ChatGPT, Reddit, Roblox under Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-chatgpt-reddit-roblox-under-digital-services-act",
+      "date": "2026-08-31"
+    }
+  ],
+  "seo": {
+    "meta_description": "OpenAI says relevance, recency and intent shape ChatGPT search ranking, and Memory can change results. See what the new help page means for your site.",
+    "focus_keyword": "ChatGPT search ranking"
+  },
+  "publishable": true,
+  "reason": ""
+}
