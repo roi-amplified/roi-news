@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-26-daily",
+  "edition": "daily",
+  "date": "2026-12-26",
+  "title": "Amazon weighs letting in OpenAI and Meta AI shopping agents, FT says",
+  "dek": "Amazon blocked outside AI assistants for more than a year. It has now let in one startup, Instinct, and the Financial Times reports slow talks with two far larger companies.",
+  "topic": "Industry",
+  "summary": [
+    "The Financial Times reported on December 25 that Amazon is discussing links with AI agents from OpenAI and Meta. No deal has been announced.",
+    "Amazon already lets one outside assistant, Instinct, recommend its products, but shoppers must buy on Amazon.",
+    "Amazon says sponsored listings do not appear inside Instinct, only after a shopper clicks through."
+  ],
+  "sections": [
+    {
+      "heading": "What was reported",
+      "paragraphs": [
+        "Amazon is in talks to connect its store with AI agents from OpenAI and Meta, [the Financial Times reported](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191) on December 25, 2026, citing unnamed sources. An AI shopping agent is an assistant that can look for products, and sometimes buy them, on a person's behalf.",
+        "No agreement has been announced. The talks are moving slowly, and data sharing, commissions and control are among the sticking points, according to [Digital Trends' summary of the report](https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/).",
+        "The report came four days after Amazon let in its first outside assistant. On December 21, [Amazon announced a partnership with Instinct](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping), a personal AI assistant that people reach by text message. Amazon CEO Andy Jassy recently described the terms Amazon wants from such deals in an interview with Stratechery, quoted by [The Aisle](https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads)."
+      ],
+      "quote": {
+        "text": "The customer experience has to be good, and there has to be a fair exchange of value in these relationships.",
+        "speaker": "Andy Jassy, CEO, Amazon",
+        "source": 3
+      }
+    },
+    {
+      "heading": "How the Instinct deal works",
+      "paragraphs": [
+        "Instinct users in the United States can ask for product ideas and get suggestions from Amazon's catalog. They do not need to log in or link an Amazon account. Instinct gets the suggestions from Alexa for Shopping, Amazon's own assistant, through a direct connection between the two systems.",
+        "The sale stays with Amazon. Instinct passes along a link, and the shopper checks out on Amazon's website or app. [TechCrunch reports](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) that the companies did not disclose financial terms.",
+        "Instinct founder Noah Shinn said on X that roughly 20% of its users already turn to it for help with shopping, [CNBC reports](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html). That is the company's own figure."
+      ],
+      "tweet": "https://x.com/noahrshinn/status/2134997324795658280"
+    },
+    {
+      "heading": "What it means for ads and sellers",
+      "paragraphs": [
+        "Advertising is a large part of the dispute. Amazon made $68.6 billion from ads in 2025, according to Digital Trends. Much of that depends on people browsing search results where brands pay for placement. An agent that goes straight to a product can skip those listings.",
+        "Paid placement does not carry over into Instinct. Amazon spokesperson Lara Hendrickson told The Aisle that sponsored listings may appear only after a user clicks through to Amazon's app or website. The Aisle corrected an earlier version of its story that said otherwise.",
+        "Other sellers have moved faster. [Fortune reported in November](https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/) that Shopify, Walmart and Best Buy were early partners of Muse, the Meta agent that Amazon blocked in September. [Shopify's guide for merchants](https://www.shopify.com/blog/how-agentic-commerce-works) says eligible stores are discoverable in ChatGPT by default. It tells them to keep prices, stock, product details and return policies accurate, because assistants rely on that information."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Nobody has said when, or whether, Amazon will reach terms with OpenAI or Meta. Fortune reported in November that any deal with Meta would need approval from both chief executives, and that the handling of search results and advertising was a main point of negotiation.",
+        "Sellers also lack answers about the deal already in place. [PPC Land notes](https://ppc.land/amazon-lets-instinct-in-three-months-after-shutting-muse-out/) that Amazon's announcement does not say whether commissions or seller fees apply to products Instinct recommends, or whether other developers will get the same connection."
+      ]
+    }
+  ],
+  "why_it_matters": "If you sell on Amazon, nothing in this report calls for a budget change yet, but buying a sponsored listing will not put your product into an Instinct recommendation. If you sell from your own site, AI assistants may already be showing your products, and wrong prices or missing details can cost you the sale. This week, pick your five best sellers and check that price, stock, product details and return policy are correct on each page. Shopify stores can also review their settings under Sales channels > Agentic.",
+  "stats": [
+    { "value": "$68.6 billion", "label": "Amazon's advertising revenue in 2025", "source": 2 },
+    { "value": "20%", "label": "Rough share of Instinct users who ask for shopping help", "source": 5 }
+  ],
+  "sources": [
+    { "publisher": "Amazon", "title": "Amazon and Instinct partner to make agentic shopping easier", "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping", "date": "2026-12-21" },
+    { "publisher": "Digital Trends", "title": "You can ask an outside AI bot to shop on Amazon now, but it still can't hit \"buy\"", "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/", "date": "2026-12-25" },
+    { "publisher": "The Aisle", "title": "Breaking: Amazon strikes AI shopping deal with Instinct", "url": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads", "date": "2026-12-21" },
+    { "publisher": "TechCrunch", "title": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out", "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/", "date": "2026-12-21" },
+    { "publisher": "CNBC", "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents", "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html", "date": "2026-12-21" },
+    { "publisher": "PPC Land", "title": "Amazon lets Instinct in, three months after shutting Muse out", "url": "https://ppc.land/amazon-lets-instinct-in-three-months-after-shutting-muse-out/", "date": "2026-12-21" },
+    { "publisher": "Fortune", "title": "Exclusive: Meta and Amazon discuss ending Muse shopping bot blockade, as ads, search emerge as key issues", "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/", "date": "2026-11-25" },
+    { "publisher": "Shopify", "title": "Agentic Commerce on Shopify: How It Works (2027)", "url": "https://www.shopify.com/blog/how-agentic-commerce-works", "date": "2026-11-30" }
+  ],
+  "seo": {
+    "meta_description": "Amazon is in talks to let AI shopping agents from OpenAI and Meta into its store, the FT reports. See what it means for sellers, ads and product pages.",
+    "focus_keyword": "AI shopping agents"
+  },
+  "publishable": true,
+  "reason": ""
+}
