@@ -1,0 +1,213 @@
+{
+  "id": "2026-12-27-weekly",
+  "edition": "weekly",
+  "date": "2026-12-27",
+  "title": "Week in review: Google and OpenAI rework ads and search for AI",
+  "dek": "Google tested ads in AI answers and steered small advertisers to Performance Max. OpenAI set tighter limits on ChatGPT ads and explained how its search picks websites.",
+  "topic": "Paid media",
+  "summary": [
+    "Google is testing new ads inside AI answers, and its help pages now send new Smart campaigns to Performance Max.",
+    "Google says a deleted post about falling clicks from AI answers was an \"editorial lapse\" that did not reflect Google Search's guidance.",
+    "OpenAI barred ChatGPT ads beside sensitive health, legal and money topics, and named relevance, recency and intent as search ranking factors."
+  ],
+  "sections": [
+    {
+      "heading": "Google tests new ads inside its AI search answers",
+      "story": "2026-12-23-daily",
+      "paragraphs": [
+        "Google is testing new ad positions, text formats and product carousels in AI Overviews, the AI answers at the top of Google results, and AI Mode, its chat-style search. The Wall Street Journal reported the tests on December 21, according to [Search Engine Roundtable's excerpts](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html). The Journal says people click less on ads inside AI searches. A planned test called Intentional Discovery would have Gemini, Google's AI model, explain why an advertiser's product fits the question. On December 24, [Search Engine Roundtable reported](https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html) seeing AI-written bullet points above ads in AI Overviews, and suggested they may be part of that test. The pressure is on Google's main business, where search revenue growth slowed from 19% in the first quarter to 12% in the third, [Fortune reports](https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/).",
+        "Your ads may already be there. [Google's help page](https://support.google.com/google-ads/answer/18826097) says existing Search, Shopping and Performance Max campaigns are eligible automatically. Results are folded into your normal reports, so you cannot see AI placements on their own. Advertisers also cannot write, edit or opt out of the notes Gemini adds. Those notes can draw on your website, so vague or outdated service pages could now affect your ads too."
+      ],
+      "quote": {
+        "text": "We’ve never really had an ad product in search at the discovery level.",
+        "speaker": "Nick Fox, senior vice president of knowledge and information, Google",
+        "source": 1
+      }
+    },
+    {
+      "heading": "Google points new Smart campaigns to Performance Max",
+      "story": "2026-12-24-daily",
+      "paragraphs": [
+        "Google's [help page for Smart campaigns](https://support.google.com/google-ads/answer/7457632), its simplest ad type, now says they \"have been upgraded to Performance Max\" and sends new campaigns there. Performance Max is the automated type that runs across all of Google's ad channels. [PPC Land found](https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/) the note on 14 of 16 English help pages it checked on December 23. Existing Smart campaigns can still be managed, and PPC Land reports no published deadline for moving them.",
+        "This matters most to small local advertisers, the people Smart campaigns were built for. Performance Max depends more on conversion tracking, the record of which clicks became calls, forms or sales. [Google says](https://support.google.com/google-ads/answer/10724896) spend may be limited without it, and PPC Land reports that Google's guidance cites at least 15 conversions over 30 days for stable results. A business with a handful of leads a month may fall short, so set up call and form tracking before starting a new campaign."
+      ],
+      "quote": {
+        "text": "You will still be able to update your existing Smart Campaigns, and they will continue to serve ads.",
+        "speaker": "Ben Karl, Google Advertising and Measurement Developer Relations team, writing in June 2026",
+        "source": 7
+      }
+    },
+    {
+      "heading": "Google calls deleted post on falling clicks an \"editorial lapse\"",
+      "story": "2026-12-21-daily",
+      "paragraphs": [
+        "A December 15 Google Cloud blog post said that when AI answers a question, \"far fewer people click through to see the source,\" [Search Engine Roundtable reported](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) on December 20. Google removed the post that day. It has since explained why. A spokesperson [told TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) on December 21 that the Cloud Networking team wrote the post for customers with specific AI crawler needs, that it was framed too broadly and that it did not reflect Google Search's guidance. Google apologized for the lapse. Google Search has long said clicks are stable. A February filing in the UK said total clicks to publishers had \"not materially changed,\" [according to PPC Land](https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/).",
+        "The post gave no figures, so it does not settle how much traffic AI answers cost any one business. Your own data can. If Search Console shows impressions holding steady while clicks fall, people may be getting their answer on the results page. Judge search by calls, forms and bookings as well as visits, and put more effort into pages for customers who are ready to hire or buy."
+      ],
+      "quote": {
+        "text": "That contract is breaking.",
+        "speaker": "Vinod Muralidhar and Mike Hansen, Google Cloud, in the deleted post",
+        "source": 9
+      }
+    },
+    {
+      "heading": "OpenAI keeps ChatGPT ads away from sensitive health, legal and money topics",
+      "story": "2026-12-22-daily",
+      "paragraphs": [
+        "[OpenAI's ad policy](https://openai.com/policies/ad-policies/), updated December 21, says ads will not run beside content focused on sensitive health, legal or financial issues, even when the question is general. Its examples include serious illness, eviction, loss of custody and debt in collections. Routine questions, such as how to file a tax return, can still carry ads. OpenAI describes the edit as a clarification. The rules on who can advertise did not change, [PPC Land reports](https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/). Licensed legal professionals in the US can advertise, while US health and finance advertisers are approved case by case.",
+        "For law firms, medical practices and financial businesses, this limits ChatGPT ads at the moments when need is most urgent. OpenAI has not said how it separates a routine question from a sensitive one, so nobody can say how much reach is lost. If you test these ads, plan around everyday questions and keep search ads and your own website for urgent ones."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2135143843418779861"
+    },
+    {
+      "heading": "OpenAI explains how ChatGPT search ranks websites",
+      "story": "2026-12-25-daily",
+      "paragraphs": [
+        "A new [OpenAI help page](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) names three things that influence which websites ChatGPT search shows. They are relevance, or how closely a page matches the subject, recency, or how current it is, and intent, or how well it helps the person finish the task. Memory, the setting that lets ChatGPT remember details about a user, can also change what it searches for. [Search Engine Journal notes](https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/) that the same three factors were already on an OpenAI page from October, and that the list says nothing about a site's quality or authority.",
+        "The practical lesson is familiar. Write pages that answer one specific question clearly, and keep them current. Your site must also let in OAI-SearchBot, OpenAI's search crawler, to be eligible. Do not judge your visibility from one search on your own account, because your history can shape the answer. A Temporary Chat set to Unpersonalized, where that option appears, gives a more neutral view."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2136082287104061852"
+    }
+  ],
+  "why_it_matters": "The decision this week is whether your conversion tracking is ready for 2027. Google is moving small advertisers toward automated campaigns, mixing AI placements into normal reports and, according to the Journal, planning to test credit for AI ads nobody clicked. Your own record of calls, forms and sales is the check on what the platform tells you. Before January budgets start, submit a test form and place a test call from your website, then confirm that both show up as conversions in Google Ads.",
+  "watch_next": "Google's January 2027 core update, a broad change to how it ranks pages, is due next month with no start date yet. On January 1, 2027, California begins requiring a clear disclosure on ads that prominently feature an AI-generated performer, according to law firm Covington & Burling. Two Google Ads deadlines follow. New Dynamic Search Ads, which build ads from your website's content, can no longer be created from sometime in January, and existing call-only ads stop showing in February 2027. If you rely on call-only ads, start replacing them now with responsive search ads that include your phone number.",
+  "stats": [
+    {
+      "value": "12%",
+      "label": "Google Search revenue growth in the third quarter of 2026",
+      "source": 1
+    },
+    {
+      "value": "14 of 16",
+      "label": "English Smart campaign help pages carrying the new note",
+      "source": 6
+    },
+    {
+      "value": "15 conversions",
+      "label": "Minimum over 30 days cited for stable Performance Max results",
+      "source": 6
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Fortune",
+      "title": "Why Google's search chief insists AI is the 'best thing that's ever happened to search'",
+      "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+      "date": "2026-12-07"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads",
+      "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+      "date": "2026-12-22"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
+      "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+      "date": "2026-12-24"
+    },
+    {
+      "publisher": "Google Ads Help",
+      "title": "About ads in AI-powered experiences in Google Search",
+      "url": "https://support.google.com/google-ads/answer/18826097",
+      "date": "2026-12-27"
+    },
+    {
+      "publisher": "Google Ads Help",
+      "title": "About Smart campaigns benefits and features",
+      "url": "https://support.google.com/google-ads/answer/7457632",
+      "date": "2026-12-23"
+    },
+    {
+      "publisher": "PPC Land",
+      "title": "Google's easiest ad campaign now comes with a forwarding address",
+      "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/",
+      "date": "2026-12-23"
+    },
+    {
+      "publisher": "Google Ads Developer Blog",
+      "title": "Changes to Support for Smart Campaigns in the Google Ads API",
+      "url": "https://developers.google.com/ads/blog/posts/2026/06/changes-to-support-for-smart-campaigns",
+      "date": "2026-06-23"
+    },
+    {
+      "publisher": "Google Ads Help",
+      "title": "Create a Performance Max campaign",
+      "url": "https://support.google.com/google-ads/answer/10724896",
+      "date": "2026-12-27"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "date": "2026-12-20"
+    },
+    {
+      "publisher": "TechCrunch",
+      "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "date": "2026-12-21"
+    },
+    {
+      "publisher": "PPC Land",
+      "title": "Google pulls Cloud post saying far fewer people click through to sources",
+      "url": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
+      "date": "2026-12-21"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Ad policies",
+      "url": "https://openai.com/policies/ad-policies/",
+      "date": "2026-12-21"
+    },
+    {
+      "publisher": "PPC Land",
+      "title": "OpenAI bars ads beside debt and eviction talk, even when it isn't personal",
+      "url": "https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/",
+      "date": "2026-12-21"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "ChatGPT search recommendation, ranking, and personalization",
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+      "date": "2026-12-23"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "date": "2026-12-24"
+    },
+    {
+      "publisher": "Google Ads Help",
+      "title": "Action Required: Transition from call ads to call assets",
+      "url": "https://support.google.com/google-ads/answer/16598240",
+      "date": "2025-10-03"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Ads Dynamic Search Ads (DSA) To AI Max Timeline Pushed Off",
+      "url": "https://www.seroundtable.com/google-ads-dsa-ai-max-extended-41497.html",
+      "date": "2026-06-12"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+      "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+      "date": "2026-12-16"
+    },
+    {
+      "publisher": "Inside Privacy (Covington & Burling)",
+      "title": "New AI Transparency Requirements Enacted for Advertisers and Deployers",
+      "url": "https://www.insideprivacy.com/advertising-marketing/new-ai-transparency-requirements-enacted-for-advertisers-and-deployers/",
+      "date": "2026-10-14"
+    }
+  ],
+  "seo": {
+    "meta_description": "Marketing week in review: Google tests ads in AI answers and points Smart campaigns to Performance Max, while OpenAI sets new limits on ChatGPT ads.",
+    "focus_keyword": "ChatGPT ads"
+  },
+  "publishable": true,
+  "reason": ""
+}
