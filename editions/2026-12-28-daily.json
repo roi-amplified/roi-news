@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-28-daily",
+  "edition": "daily",
+  "date": "2026-12-28",
+  "title": "Google Business Profile suspensions reported over Christmas",
+  "dek": "Search Engine Roundtable found about 200 forum mentions of suspended local listings in a few days. Google has not explained them, and it is unclear how widespread the problem is.",
+  "topic": "AI search & SEO",
+  "summary": [
+    "Business owners reported Google Business Profile suspensions from about December 23, 2026, through Christmas.",
+    "Google has not commented, and one tracking tool showed no significant spike, so the true scale is unknown.",
+    "Google allows one appeal per decision, says reviews can take up to 5 business days and warns against creating a replacement profile."
+  ],
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Businesses began reporting a jump in Google Business Profile suspensions around December 23, 2026, and the reports continued through Christmas, [according to Search Engine Roundtable](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html). A Business Profile is the free listing that shows a company's hours, phone number and reviews in Google Search and Google Maps.",
+        "Barry Schwartz, the site's executive editor, published the report on December 27. He found about 200 mentions of suspensions in Google's Business Profile forum over a few days. He said an automated process may be the cause, but he could not check that with Google during the holiday."
+      ],
+      "quote": {
+        "text": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles.",
+        "speaker": "Barry Schwartz, executive editor, Search Engine Roundtable",
+        "source": 1
+      }
+    },
+    {
+      "heading": "What one owner describes",
+      "paragraphs": [
+        "One of the owners of a New Jersey roofing company [wrote in Google's forum](https://support.google.com/business/thread/482793449/nj-roofing-contractor-suspended-dec-24-by-automated-moderation-appeal-under-review?hl=en) that its profile was suspended on the morning of December 24. The owner said the notice cited a policy violation but did not say what broke the rules. The company's visibility in Google Maps \"disappeared virtually overnight,\" the owner wrote.",
+        "The owner said the company appealed the same day with its lease, business registration, contractor licenses and photos. When the post went up, the appeal was still under review. We have not verified the owner's account, and Google has not commented on it in the thread.",
+        "The post also mentions a detail that may matter. The company had just expanded into two more office suites, and its new permanent signs were not due until December 29. A volunteer in the thread guessed that showing the address before the signs were up caused the suspension. That is a guess, and Google has not confirmed it."
+      ]
+    },
+    {
+      "heading": "What Google's rules say",
+      "paragraphs": [
+        "[Google's guidelines](https://support.google.com/business/answer/3038177?hl=en) say a business that shows its address should have permanent signs with its name there. A virtual office, meaning a rented mailing address where the business does not operate, is not eligible. An office in a coworking space needs clear signs, customer visits during business hours and the company's own staff on site.",
+        "Companies that travel to their customers, such as plumbers, should hide their address and list a service area instead.",
+        "Owners who think a suspension is wrong can use [Google's appeals tool](https://support.google.com/business/answer/4569145?hl=en). Google accepts business registration, a business license, tax certificates and utility bills as evidence, and the name and address should match the profile. An appeal can be submitted only once. If it is denied, the owner can ask for an additional review and add new evidence.",
+        "Google says [reviews can take up to 5 business days](https://support.google.com/business/answer/13597551?hl=en). It tells owners not to send several appeals for the same issue and not to create a new profile for the same business. The appeal itself got shorter in November, when Google [replaced a multi-step process with a single form](https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html), Search Engine Roundtable reported."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "The size of the problem is in doubt. Search Engine Roundtable noted that a tool built to track suspensions [did not show a significant spike](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html). Forum posts show that people are complaining, but they cannot show how many profiles were suspended or how many of those suspensions were mistakes.",
+        "We found no public statement from Google on whether this was a planned enforcement sweep, an error or a normal level of suspensions that drew more attention over the holiday. Schwartz wrote that he does not know how long affected listings will take to come back."
+      ]
+    }
+  ],
+  "why_it_matters": "For a local business, a suspended profile can cut off calls and directions from Google Maps without warning. The reports are unconfirmed, so there is no reason to change a listing that is working and follows the rules. Today, sign in to your Business Profile, confirm it is live, and check that its name and address match your signs. Then save your registration, license and a recent utility bill in one folder in case you need to appeal.",
+  "stats": [
+    {
+      "value": "about 200",
+      "label": "Suspension mentions found in Google's forum over a few days",
+      "source": 1
+    },
+    {
+      "value": "5 business days",
+      "label": "Longest Google says an appeal review can take",
+      "source": 4
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
+      "url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+      "date": "2026-12-27"
+    },
+    {
+      "publisher": "Google Business Profile Community",
+      "title": "NJ roofing contractor suspended Dec 24 by automated moderation | Appeal under review",
+      "url": "https://support.google.com/business/thread/482793449/nj-roofing-contractor-suspended-dec-24-by-automated-moderation-appeal-under-review?hl=en",
+      "date": "2026-12-26"
+    },
+    {
+      "publisher": "Google Business Profile Help",
+      "title": "Fix suspended or disabled profiles",
+      "url": "https://support.google.com/business/answer/4569145?hl=en",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "Google Business Profile Help",
+      "title": "Appeal Business Profile content & profile restrictions",
+      "url": "https://support.google.com/business/answer/13597551?hl=en",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "Google Business Profile Help",
+      "title": "Guidelines for representing your business on Google",
+      "url": "https://support.google.com/business/answer/3038177?hl=en",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Business Profiles Appeals Simplified Into A Single Form",
+      "url": "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html",
+      "date": "2026-11-24"
+    }
+  ],
+  "seo": {
+    "meta_description": "Owners report Google Business Profile suspensions over Christmas 2026. What is known, what Google has not explained, and how to prepare an appeal.",
+    "focus_keyword": "Google Business Profile suspensions"
+  },
+  "publishable": true,
+  "reason": ""
+}
