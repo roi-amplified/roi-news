@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-29-daily",
+  "edition": "daily",
+  "date": "2026-12-29",
+  "title": "Anthropic removes Claude Desktop device check after backlash",
+  "dek": "The AI company says the hidden fraud test ran on fewer than 10% of personal accounts and never read chats. Personal plans used on work computers may have been included.",
+  "topic": "Industry",
+  "summary": [
+    "Anthropic turned off and removed a hidden check in its Claude Desktop app that collected details about users' computers.",
+    "The company says the test ran from December 15 to 27, 2026, did not read chats or documents, and never ran on Team or Enterprise plans.",
+    "Personal accounts used on work devices may have been included, and Anthropic says it is deleting the data."
+  ],
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Anthropic, the company behind the Claude AI assistant, has removed a hidden device check from its desktop app after users objected. [Anthropic's help page](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) says the check was a fraud prevention test that ran in Claude Desktop from December 15 to 27, 2026. It reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.",
+        "The check came to light after a developer who uses the name WJZ_P took apart the Windows app on Christmas Day, [Gizmodo reported](https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174). The developer found an encrypted file named Umber Finch that Anthropic's servers could unlock about 30 seconds after a user logged in.",
+        "Addy Osmani, an Anthropic engineer who works on Claude Code, confirmed the test on X. He said it was meant to catch people who run large numbers of fake accounts or resell access to Claude."
+      ],
+      "quote": {
+        "text": "It didn’t read your chats and we’ve turned off the test.",
+        "speaker": "Addy Osmani, engineer, Anthropic",
+        "source": 2
+      },
+      "tweet": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+      "heading": "What the check collected",
+      "paragraphs": [
+        "[Anthropic says](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) the test gathered machine IDs, serial numbers, hardware details, antivirus and disk encryption status, and whether the computer used a VPN, a tool that hides a user's network location. It also noted whether an employer or school managed the device. Anthropic says the identifiers were scrambled and that it did not collect chats, documents or anything typed.",
+        "The developer's own test of the Windows version, run offline, made 153 system queries and produced a report with 136 fields, according to Gizmodo. That report also counted keyboard and mouse events over five seconds, without recording which keys were pressed. Anthropic's list does not mention those counts.",
+        "Critics called it spyware, Gizmodo reported. Patrick Wardle, a Mac security researcher at the Objective-See Foundation, [studied the Mac version](https://objective-see.org/blog/blog_0x8B.html) and disagreed with that label, based on what he could verify. He found Anthropic's fraud explanation plausible, but he counted 37 fields in one part of the code and could not confirm which ones Anthropic's servers asked for."
+      ],
+      "quote": {
+        "text": "So yes, Anthropic’s explanation strikes me as quite plausible.",
+        "speaker": "Patrick Wardle, Objective-See Foundation",
+        "source": 3
+      }
+    },
+    {
+      "heading": "Who was affected",
+      "paragraphs": [
+        "Anthropic says the test never ran on Team or Enterprise plans, on accounts that use its API (the connection developers use to build on Claude), or on Claude Code in the terminal. A personal plan [may have been included even on a work device](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), the company says. A separate claim, [reported by Search Engine Journal](https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/), says Claude Code collects device and account identifiers and coding activity on its own. The personal plan detail matters for any business where employees use their own AI accounts on office computers.",
+        "The iOS and Android apps contained code for a similar test. Anthropic says that is also turned off, and that coming app updates will remove it.",
+        "Claude Desktop updates itself unless the computer runs Linux or an organization manages its updates. On the default release channel, version 20.3155.2 removes the code. Finding a file named Umber Finch does not prove that data was collected, Anthropic says."
+      ]
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Anthropic's help page admits the code \"was broader than the test required\" and could have allowed access to data the company says it did not collect. It says it is deleting what it gathered, except where the law requires it to keep records. We found no outside confirmation of the deletion.",
+        "The page does not give the number of accounts involved, or say how many phones were checked. Some users have also asked [whether the test complied with European privacy law](https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/), Search Engine Journal reported. We did not find a regulator's response.",
+        "Anthropic says it will look for ways to be more open about similar tests. Osmani said he was not involved in the changes and pushed to shut the check down, [according to The Decoder](https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/)."
+      ],
+      "tweet": "https://x.com/addyosmani/status/2137782466043654191"
+    }
+  ],
+  "why_it_matters": "Many small businesses let staff use personal AI accounts for work, and this test treated those accounts differently from business plans. Nothing here shows that client information was read, so there is no need to panic or drop a tool that works for you. It is a reason to know which AI apps are on company computers and who controls the accounts. This week, ask each employee which AI apps they use and on which plan, update Claude Desktop where it is installed, and decide whether work use belongs on a business plan.",
+  "stats": [
+    {
+      "value": "fewer than 10%",
+      "label": "Personal accounts on Claude Desktop reached by the test",
+      "source": 1
+    },
+    {
+      "value": "153",
+      "label": "System queries in a developer's offline Windows test",
+      "source": 2
+    },
+    {
+      "value": "136 fields",
+      "label": "Size of the report that offline test produced",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Anthropic (Claude Help Center)",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "Gizmodo",
+      "title": "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash",
+      "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "Objective-See Foundation",
+      "title": "Umber Finch: Reverse engineering Claude Desktop's anti-fraud code on macOS",
+      "url": "https://objective-see.org/blog/blog_0x8B.html",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying",
+      "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "The Decoder",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "date": "2026-12-28"
+    }
+  ],
+  "seo": {
+    "meta_description": "Anthropic removed a hidden Claude Desktop device check after a backlash. See what it collected, which accounts were included and what to check at work.",
+    "focus_keyword": "Claude Desktop device check"
+  },
+  "publishable": true,
+  "reason": ""
+}
