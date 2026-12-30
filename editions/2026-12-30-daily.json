@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-30-daily",
+  "edition": "daily",
+  "date": "2026-12-30",
+  "title": "Google says a hacker copied code for two Gemini AI models",
+  "dek": "The Google Gemini breach began with a flaw involving an employee login. Google says it has found no sign that customer or user data was accessed.",
+  "topic": "Industry",
+  "summary": [
+    "Google says an attacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25, 2026.",
+    "The company says it has found no sign of access to customer or user data, and that its products are working normally.",
+    "Google has not said how much code was taken or whether it included model weights, the most valuable part of an AI system."
+  ],
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Google disclosed on December 29, 2026 that an attacker broke into one of its cloud testing environments and copied code for two of its Gemini AI models. [Google's announcement](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) says the break-in took place on December 24 and 25 and involved Gemini 4 Hydrogen and Gemini 4 Carbon, both already available to the public.",
+        "Google says the attacker used a vulnerability involving an employee credential, meaning the details or keys that prove who is logging in. Its security teams have since blocked the attacker's access to the testing environment. Google says it is working with law enforcement to identify the person or group responsible.",
+        "Google's parent company, Alphabet, also reported the break-in to investors in [a filing with the Securities and Exchange Commission](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm). It used the section of the form reserved for material cybersecurity incidents, which are those a company considers important to shareholders."
+      ],
+      "quote": {
+        "text": "Our products and operations continue to operate normally.",
+        "speaker": "Heather Adkins, VP of Security Engineering, and Chris Betz, CISO of Google Cloud",
+        "source": 1
+      },
+      "video": "https://www.youtube.com/watch?v=U251-N_GdOI"
+    },
+    {
+      "heading": "What it means for Google Search and Google Ads",
+      "paragraphs": [
+        "Google uses Hydrogen in its AI search features. In November, Google made it the default in AI Mode, its chat-style search, and began using it for the hardest questions in AI Overviews, the AI answers at the top of Google results, [Search Engine Journal reported](https://www.searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096/).",
+        "Nothing disclosed so far points to a change in search rankings, ads or AI answers. Google says it has found no signs that anyone tampered with the models or reached customer, user or training data. Its statement does not name Google Ads, Analytics or Merchant Center, and no advertiser data has been reported as exposed, [according to PPC Land](https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/).",
+        "Google's announcement does not ask customers to change a password or take any other step."
+      ],
+      "tweet": "https://x.com/rmstein/status/2120941443359576166"
+    },
+    {
+      "heading": "How serious it is depends on what was taken",
+      "paragraphs": [
+        "Google has described the stolen material only as code. It has not said whether that includes model weights, the learned values that make a trained AI model work. Someone who holds the weights may be able to run a copy of the model without the owner's safeguards.",
+        "Juan Andres Guerrero-Saade, a security and AI researcher at SentinelOne, told [Reuters, in a report carried by HuffPost](https://www.huffpost.com/entry/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach_n_6b33c964e4b01dd576d7e305), that theft of the software that runs the model would be less worrying. He said stolen weights would be a much greater concern. Reuters described the case as one of the first disclosed thefts of AI technology from a major Silicon Valley company.",
+        "A person familiar with the matter told the Financial Times that it would be hard to recreate either model from the stolen code alone, [The Decoder reported](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/)."
+      ],
+      "quote": {
+        "text": "Assuming ‘model code’ refers to their inferencing stack or surrounding systems, this isn’t all that worrying.",
+        "speaker": "Juan Andres Guerrero-Saade, distinguished fellow, SentinelOne",
+        "source": 3
+      }
+    },
+    {
+      "heading": "What is still unknown",
+      "paragraphs": [
+        "Google has not explained how the credential was compromised, how long the attacker was inside or how much code was copied. No attacker has been named. The FBI is investigating, according to the Financial Times report [cited by The Decoder](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/).",
+        "French AI company Mistral reported a security incident in its own testing environments two days before Google's disclosure. Reuters could not determine whether the two are related.",
+        "The way in is a familiar one for any business: access tied to an employee. Google Ads already asks for extra proof in some cases. [Google's help page](https://support.google.com/google-ads/answer/16917887?hl=en) says advertisers may need a passkey, a sign-in tied to a device, fingerprint or face scan, before adding users or changing billing. That rule predates this incident, and Google has not linked the two."
+      ],
+      "tweet": "https://x.com/adsliaison/status/2078145884424966422"
+    }
+  ],
+  "why_it_matters": "Nothing Google has disclosed calls for a change to your search, ads or website plans, and there is no reported exposure of advertiser accounts. The useful lesson is that one employee credential helped an attacker into a company with Google's security resources. Your Google Ads, Analytics and CRM accounts hold billing details and customer information, and old logins are easy to forget. This week, open Access and security in the Google Ads Admin menu, remove anyone who no longer needs access, and check the Passkey status column for everyone who remains.",
+  "sources": [
+    {
+      "publisher": "Google (The Keyword)",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "date": "2026-12-29"
+    },
+    {
+      "publisher": "Alphabet (SEC filing)",
+      "title": "Form 8-K, Item 1.05: Material Cybersecurity Incidents",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "date": "2026-12-29"
+    },
+    {
+      "publisher": "Reuters via HuffPost",
+      "title": "Google Says Hacker Stole Code Of Two Gemini AI Models In Data Breach",
+      "url": "https://www.huffpost.com/entry/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach_n_6b33c964e4b01dd576d7e305",
+      "date": "2026-12-29"
+    },
+    {
+      "publisher": "PPC Land",
+      "title": "Google had a Christmas break-in. Code for two Gemini models was copied",
+      "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/",
+      "date": "2026-12-29"
+    },
+    {
+      "publisher": "The Decoder",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "date": "2026-12-30"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "Google Makes Gemini 4 Hydrogen The Default Model In AI Mode",
+      "url": "https://www.searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096/",
+      "date": "2026-11-12"
+    },
+    {
+      "publisher": "Google Ads Help",
+      "title": "Use a passkey to complete sensitive actions",
+      "url": "https://support.google.com/google-ads/answer/16917887?hl=en",
+      "date": "2026-12-30"
+    }
+  ],
+  "seo": {
+    "meta_description": "Google Gemini breach explained: a hacker copied code for two AI models. See what Google says about customer data, Search and Ads, and what to check.",
+    "focus_keyword": "Google Gemini breach"
+  },
+  "publishable": true,
+  "reason": ""
+}
