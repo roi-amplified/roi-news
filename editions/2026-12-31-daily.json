@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-31-daily",
+  "edition": "daily",
+  "date": "2026-12-31",
+  "title": "Google Ads to pause accounts missing required certifications",
+  "dek": "A Google Ads account pause will soon cover any restricted ad that lacks its required certification. Google says to remove those ads or apply before January 30, 2027.",
+  "topic": "Paid media",
+  "summary": [
+    "Google will pause whole ad accounts that run restricted ads without the required certification, starting in January 2027.",
+    "Deleting the ad after a pause will not help. Google says the account stays paused until the certification is approved.",
+    "Online pharmacies, telemedicine, addiction treatment and health insurance are among the US categories that need certification."
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "Google will start pausing Google Ads accounts that run ads for restricted content without the certification Google requires. It posted the change on December 30, 2026, in [a policy notice](https://support.google.com/adspolicy/answer/19018884?hl=en). Restricted content means products and services Google allows in ads only under certain conditions.",
+        "Until now, this type of pause applied only to online gambling and content that promotes gambling. Google says it will now cover every restricted content and features policy that calls for a certification or verification.",
+        "Google says enforcement begins in January 2027 and reaches full force gradually over the following weeks. It tells advertisers to remove affected ads or apply for certification before January 30, 2027. [Search Engine Roundtable](https://www.seroundtable.com/google-ads-pause-without-cert-42879.html) and [Search Engine Journal](https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/) both reported the change on Wednesday."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2138402078103912781"
+    },
+    {
+      "heading": "How a pause works",
+      "paragraphs": [
+        "A pause stops the whole account, including campaigns that have nothing to do with the restricted product. Google's [page on account pausing](https://support.google.com/adspolicy/answer/9872152?hl=en) says paused accounts can't run any ads, though the owner can still open the account and see its reports.",
+        "The effect can spread. The same page says accounts related to a paused one, such as those using the same payment method, may also be paused. So may linked Merchant Center accounts, which hold the product listings for shopping ads.",
+        "Taking the ad down before a pause is one of Google's two ways to avoid trouble. Taking it down afterward does not work. The notice says that \"simply deleting or editing the violating ads will not unpause the account.\" The advertiser has to apply for the certification and receive it, and the account must meet Google's other rules."
+      ],
+      "quote": {
+        "text": "Under the expanded policy, a missing certification for one service could stop the business from generating leads for all its other services.",
+        "speaker": "Brooke Osmundson, Search Engine Journal",
+        "source": 2
+      }
+    },
+    {
+      "heading": "Who needs a certification",
+      "paragraphs": [
+        "Healthcare has many of the rules a smaller business is likely to meet. Google says advertisers must be certified to promote [prescription drug services](https://support.google.com/adspolicy/answer/15598647?hl=en), a group that includes online pharmacies and telemedicine providers. It says it errs on the side of caution here, especially with landing pages that appear to help people get prescription medicine online.",
+        "In the United States, Google also requires certification for [health insurance ads and for drug and alcohol addiction services](https://support.google.com/adspolicy/answer/176031?hl=en). Ads that cover only dental, vision or travel health insurance are not restricted. Many of these advertisers need outside approval before Google's own. Addiction treatment providers, for example, must first be certified by LegitScript, a company that charges a fee to vet applicants.",
+        "Outside healthcare, Google's [policy overview](https://support.google.com/adspolicy/answer/6008942?hl=en) lists gambling, dating services, prediction markets and cryptocurrency exchanges and wallets among the categories that need certification. A shop that simply accepts cryptocurrency as payment may not need one."
+      ]
+    },
+    {
+      "heading": "What is still unclear",
+      "paragraphs": [
+        "Google's notice does not list every policy it covers, and it does not say how long a certification review will take. Search Engine Journal also noted that Google gave no timeline for restoring a paused account. The notice does not say whether an advertiser will get a warning first.",
+        "The notice's headline says \"January 2026,\" but its text gives January 2027 for enforcement and was posted this week, so we have used the 2027 dates.",
+        "Healthcare advertisers have a second update to watch. Google said on December 14, 2026, that it will [revise its healthcare and medicines policy](https://support.google.com/adspolicy/answer/18876139?hl=en) in January 2027. The revision will clarify the rules for over-the-counter drugs and the types of content that need certification."
+      ]
+    }
+  ],
+  "why_it_matters": "One uncertified ad could now take every campaign in the account offline, and removing it afterward won't bring the account back. Medical practices, clinics and insurance sellers have the most to check, especially if they added a service such as telemedicine this year. Most businesses that sell nothing on Google's restricted list should see no change. Before January 30, compare each service you advertise with Google's restricted content list, then confirm that any certification you need is approved for your current website and the locations you target.",
+  "sources": [
+    {
+      "publisher": "Google Advertising Policies Help",
+      "title": "Update to Google Ads Account Pausing (January 2026)",
+      "url": "https://support.google.com/adspolicy/answer/19018884?hl=en",
+      "date": "2026-12-30"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "Google Ads Expands Account Pauses For Missing Certification",
+      "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+      "date": "2026-12-30"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+      "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+      "date": "2026-12-30"
+    },
+    {
+      "publisher": "Google Advertising Policies Help",
+      "title": "Update to Google Ads Healthcare and medicines policy (January 2027)",
+      "url": "https://support.google.com/adspolicy/answer/18876139?hl=en",
+      "date": "2026-12-14"
+    },
+    {
+      "publisher": "Google Advertising Policies Help",
+      "title": "About Google Ads account pausing",
+      "url": "https://support.google.com/adspolicy/answer/9872152?hl=en",
+      "date": "2026-12-31"
+    },
+    {
+      "publisher": "Google Advertising Policies Help",
+      "title": "Healthcare and medicines",
+      "url": "https://support.google.com/adspolicy/answer/176031?hl=en",
+      "date": "2026-12-31"
+    },
+    {
+      "publisher": "Google Advertising Policies Help",
+      "title": "Prescription drug services",
+      "url": "https://support.google.com/adspolicy/answer/15598647?hl=en",
+      "date": "2026-12-31"
+    },
+    {
+      "publisher": "Google Advertising Policies Help",
+      "title": "Google Ads policies",
+      "url": "https://support.google.com/adspolicy/answer/6008942?hl=en",
+      "date": "2026-12-31"
+    }
+  ],
+  "seo": {
+    "meta_description": "A Google Ads account pause will hit advertisers running restricted ads without certification from January 2027. See who is affected and what to check.",
+    "focus_keyword": "Google Ads account pause"
+  },
+  "publishable": true,
+  "reason": ""
+}
