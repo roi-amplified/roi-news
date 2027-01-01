@@ -1,0 +1,110 @@
+{
+  "id": "2027-01-01-daily",
+  "edition": "daily",
+  "date": "2027-01-01",
+  "title": "Claude sent chat titles to an outside fraud vendor, Anthropic says",
+  "dek": "Claude chat titles from every web and desktop plan went to a company called Sift from June 2024 to December 2026. Anthropic says full conversations were not shared.",
+  "topic": "Industry",
+  "summary": [
+    "Anthropic says it mistakenly sent the titles of Claude chats, projects and artifacts to Sift, a fraud detection company.",
+    "The sharing covered all plans on the web and in the desktop app. Titles can repeat a user's prompt word for word.",
+    "Anthropic says full conversations were not shared, Sift is helping delete the data, and it is now auditing its other vendors."
+  ],
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Anthropic, the company behind the Claude AI assistant, says it mistakenly sent the titles of customers' chats to an outside company for about 2.5 years. [Anthropic's help page](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) says the titles of chats, projects and artifacts (documents and other items Claude creates) went to Sift, a vendor it uses to detect fake accounts and fraud. The page says Sift did not need all of this data and that Anthropic should not have sent it.",
+        "The disclosure followed a post by David Bellamy, an AI research scientist. He found Claude sending Sift account IDs, hardware information, chat addresses and readable conversation titles, [according to The Hacker News](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html).",
+        "On December 31, 2026, Anthropic's technology chief, Rahul Patil, apologized in a post on the company's X account, [Reuters reported](https://whtc.com/2026/12/31/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/). He said customers had probably read about the problems elsewhere before hearing from Anthropic."
+      ],
+      "quote": {
+        "text": "I feel those deeply as the head of engineering, and I want to personally apologize for them.",
+        "speaker": "Rahul Patil, chief technology officer, Anthropic",
+        "source": 2
+      },
+      "tweet": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+      "heading": "What was shared",
+      "paragraphs": [
+        "Claude usually writes a chat's title itself, as a short summary. [Anthropic says](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) titles can also quote a prompt word for word, and users can edit them. A title could therefore contain a client's name or the subject of a private matter if someone typed it.",
+        "Some web page addresses were shared too. If a person opened Claude from a link with a prompt already filled in, the address may have included that prompt. In limited cases, Sift may also have collected a phone's location if the user had given the Claude app location access. That applies to app versions released between September 2025 and July 2026.",
+        "Anthropic says full conversations were not shared. It also says Sift has given assurances that it does not use the titles to train its models."
+      ]
+    },
+    {
+      "heading": "Who was affected",
+      "paragraphs": [
+        "The list covers [all plans](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) for Claude on the web and Claude Desktop, from June 2024 to December 2026. Claude Code, the company's coding tool, was affected on the web from January to May 2026 and in the desktop app from January to December 2026. Claude Duet was affected from September to December 2026.",
+        "Titles were not shared from the Claude API (the connection developers use to build on Claude), Claude Code in the terminal, Claude for Government, or Claude accessed through Amazon Bedrock, Google Vertex AI or Microsoft Foundry.",
+        "This is separate from the hidden device check we covered on December 29, 2026. [That test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) never ran on Team or Enterprise plans, Anthropic said. The help page for the new disclosure makes no such exception.",
+        "Anthropic was not the only AI company explaining a data problem this week. OpenAI said a bug caused its Codex coding app to send local code changes to its servers even when analytics was off, [The Hacker News reported](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html). OpenAI says it has disabled the feature and is deleting the data."
+      ]
+    },
+    {
+      "heading": "What comes next",
+      "paragraphs": [
+        "Anthropic says it is fixing the issue for all users and that Sift is working with it to delete the data promptly. [The help page](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) gives no deletion deadline and does not say how many accounts were involved. It also does not say whether customers will be notified individually. Anthropic is still investigating and says it will update the page if it finds more.",
+        "Patil said the company will publish privacy principles, cut data collection it does not need and add privacy staff, [according to Business Today](https://www.businesstoday.in/technology/story/anthropic-promises-privacy-reset-in-2027-what-claudes-engineering-head-rahul-patil-has-admitted-576730-2027-01-01), which published his full post. Separately, two Claude subscribers have sued in federal court in California over the earlier device check, [The Decoder reported](https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/)."
+      ],
+      "quote": {
+        "text": "We’re auditing all our vendor relationships right now, and will report any findings.",
+        "speaker": "Rahul Patil, chief technology officer, Anthropic",
+        "source": 2
+      }
+    }
+  ],
+  "why_it_matters": "A chat title can reveal a client, a patient or a deal even when the conversation stays private, and this time business plans were not excluded. Law firms, medical practices and anyone with confidentiality agreements should find out whether staff put names or case details into Claude. If they did, ask your attorney or compliance adviser whether you need to do anything. This week, have staff restart Claude Desktop, refresh open Claude tabs and update the phone app to version 1.260709 or later, then set a rule that client names stay out of AI prompts and chat titles.",
+  "stats": [
+    {
+      "value": "2.5 years",
+      "label": "How long Claude chat titles went to Sift",
+      "source": 4
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Anthropic (Claude Help Center)",
+      "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "date": "2026-12-31"
+    },
+    {
+      "publisher": "Business Today",
+      "title": "Anthropic promises privacy reset in 2027: What Claude's engineering head Rahul Patil has admitted",
+      "url": "https://www.businesstoday.in/technology/story/anthropic-promises-privacy-reset-in-2027-what-claudes-engineering-head-rahul-patil-has-admitted-576730-2027-01-01",
+      "date": "2027-01-01"
+    },
+    {
+      "publisher": "Reuters (via WHTC)",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "url": "https://whtc.com/2026/12/31/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
+      "date": "2026-12-31"
+    },
+    {
+      "publisher": "The Hacker News",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "date": "2027-01-01"
+    },
+    {
+      "publisher": "The Decoder",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "date": "2027-01-01"
+    },
+    {
+      "publisher": "Anthropic (Claude Help Center)",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "date": "2026-12-28"
+    }
+  ],
+  "seo": {
+    "meta_description": "Anthropic says Claude chat titles went to fraud vendor Sift from June 2024 to December 2026. See which plans were affected and what to check at work.",
+    "focus_keyword": "Claude chat titles"
+  },
+  "publishable": true,
+  "reason": ""
+}
