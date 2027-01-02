@@ -1,0 +1,105 @@
+{
+  "id": "2027-01-02-daily",
+  "edition": "daily",
+  "date": "2027-01-02",
+  "title": "ChatGPT ads drop bid caps next week and bar Instagram links",
+  "dek": "OpenAI retires two manual bid limits for ChatGPT ads the week of January 4, 2027. Ads also can no longer send people to Instagram or straight into a messaging chat.",
+  "topic": "Paid media",
+  "summary": [
+    "OpenAI is retiring Max Bid and Max CPC, the settings that cap what an advertiser bids in ChatGPT, the week of January 4, 2027.",
+    "The replacements aim for an average cost, so a single click or sale can cost more than the number you enter.",
+    "ChatGPT ads also can't link to Instagram or directly to a messaging chat, so advertisers need a web page that identifies the business."
+  ],
+  "sections": [
+    {
+      "heading": "What is changing",
+      "paragraphs": [
+        "OpenAI is removing two manual bid limits from ChatGPT ads. [OpenAI's help page](https://help.openai.com/en/articles/20001634-bidding-strategies-and-pricing-for-chatgpt-ads) says Max Bid and Max CPC will retire for existing campaigns the week of January 4, 2027. Max Bid puts a ceiling on each bid in campaigns built to win sales or leads. Max CPC (cost per click) sets the highest bid for a click.",
+        "The change was first announced in November, when OpenAI [emailed advertisers](https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html) a retirement date of January 1, according to Search Engine Roundtable. The help page and a [December reminder](https://www.seroundtable.com/chatgpt-ads-updates-42742.html) to advertisers give the week of January 4 instead. OpenAI tells advertisers who still use either setting to switch in Ads Manager, its ad buying tool, before the change.",
+        "A second change concerns where ads can lead. OpenAI now bars Instagram links as the destination for a ChatGPT ad, [Search Engine Roundtable reported](https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html) on December 31, 2026."
+      ],
+      "quote": {
+        "text": "By switching prior to retirement, the advertiser is able to set its new target at the time of the switch.",
+        "speaker": "Matt G. Southern, senior news writer, Search Engine Journal",
+        "source": 3
+      },
+      "tweet": "https://x.com/rustybrick/status/2131175941648912793"
+    },
+    {
+      "heading": "How the new bidding works",
+      "paragraphs": [
+        "Two options replace the old limits. Target CPA (cost per action) is the average an advertiser wants to pay for a sale or lead. Target CPC is the average it wants to pay for a click. OpenAI's system then raises or lowers each bid to work toward that average.",
+        "The important difference is that a target is not a cap. [OpenAI says](https://help.openai.com/en/articles/20001634-bidding-strategies-and-pricing-for-chatgpt-ads) some clicks or sales may cost more than the target, and the final average can also land above it. A target set well below recent results may limit how often ads appear.",
+        "OpenAI gives an example. A campaign that spent $400 and brought in 10 purchases paid $40 for each one. Entering a $20 target does not mean the system can find purchases at half the cost.",
+        "A third option, Intelligent bidding, sets bids automatically within a budget and has no cost target. It was previously called Maximize Results. Advertisers can also be charged for clicks or views while aiming for sales, because OpenAI treats the bidding goal and the billing method as separate settings."
+      ]
+    },
+    {
+      "heading": "What the Instagram rule says",
+      "paragraphs": [
+        "[OpenAI's ad policy](https://openai.com/policies/ad-policies/), updated December 21, 2026, says ad links and landing pages may not link to Instagram or directly to messaging chats or groups. Redirects, which pass a visitor from one address to another, are covered too. A business website can still offer messaging as a way to get in touch.",
+        "[OpenAI's guide to creating ads](https://help.openai.com/en/articles/20001212-creating-ads-in-ads-manager) tells advertisers to pick a landing page that identifies the business and what it offers. This matters most to small companies that use an Instagram profile in place of a website, or that send ad clicks straight to a chat."
+      ],
+      "tweet": "https://x.com/rustybrick/status/2138616487988359274"
+    },
+    {
+      "heading": "What is still unclear",
+      "paragraphs": [
+        "Campaigns left on an old setting will move to the matching target, according to Search Engine Roundtable's [report on the November email](https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html). OpenAI's bidding page does not say what amount that target will be, [Search Engine Journal noted](https://www.searchenginejournal.com/chatgpt-ads-is-replacing-max-bid-max-cpc-with-cost-targets/596491/) in November. The page we read on January 2, 2027, still does not say. It also gives no exact day for the switch.",
+        "The reach of the Instagram rule is open to question as well. The main text of [the policy](https://openai.com/policies/ad-policies/) applies to all advertiser links and landing pages, while its change log describes a ban on Instagram links \"during onboarding,\" meaning when an advertiser signs up. OpenAI does not explain what happens to ads already running with an Instagram link. It also does not say whether an ordinary Instagram icon on a company's website counts.",
+        "Businesses that buy ChatGPT ads through another company's software have a separate date. OpenAI says the old bid fields in its API, the connection those tools use, are deprecated starting January 1, 2027. Search Engine Journal advises those advertisers to confirm whether their tool sets a fixed bid or an average target."
+      ]
+    }
+  ],
+  "why_it_matters": "If you run ChatGPT ads with a bid limit, that limit is about to stop protecting you from expensive clicks. A target and a sensible budget can still control spending, but you will need to watch the average cost more closely in the first weeks. Before Monday, open Ads Manager, find any campaign on Max Bid or Max CPC, and switch it to a target based on what you recently paid per click or lead. While you are there, confirm that every ad leads to a page on your own website.",
+  "sources": [
+    {
+      "publisher": "OpenAI Help Center",
+      "title": "Bidding strategies and pricing for ChatGPT Ads",
+      "url": "https://help.openai.com/en/articles/20001634-bidding-strategies-and-pricing-for-chatgpt-ads",
+      "date": "2026-12-28"
+    },
+    {
+      "publisher": "OpenAI",
+      "title": "Ad policies",
+      "url": "https://openai.com/policies/ad-policies/",
+      "date": "2026-12-21"
+    },
+    {
+      "publisher": "Search Engine Journal",
+      "title": "ChatGPT Ads Is Replacing Max Bid & Max CPC With Cost Targets",
+      "url": "https://www.searchenginejournal.com/chatgpt-ads-is-replacing-max-bid-max-cpc-with-cost-targets/596491/",
+      "date": "2026-11-10"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "url": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "date": "2026-12-31"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "ChatGPT Ads Update: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
+      "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Updates ChatGPT Ads Bidding Options",
+      "url": "https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html",
+      "date": "2026-11-05"
+    },
+    {
+      "publisher": "OpenAI Help Center",
+      "title": "Creating ads in Ads Manager",
+      "url": "https://help.openai.com/en/articles/20001212-creating-ads-in-ads-manager",
+      "date": "2027-01-02"
+    }
+  ],
+  "seo": {
+    "meta_description": "ChatGPT ads lose Max Bid and Max CPC the week of January 4, 2027, and can no longer link to Instagram. See what replaces them and what to check now.",
+    "focus_keyword": "ChatGPT ads"
+  },
+  "publishable": true,
+  "reason": ""
+}
